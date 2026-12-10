@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حساب کاربری | شوکو لایف</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--green:#52785c;--pale:#eef4ed;--line:#e7ece5;--ink:#20251f;--muted:#7d857d}
+*{box-sizing:border-box}body{margin:0;background:#fbfcf9;color:var(--ink);font-family:Vazirmatn,sans-serif}button,input{font:inherit}.wrap{max-width:520px;margin:38px auto;padding:0 18px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.brand{display:flex;align-items:center;gap:10px}.logo{width:42px;height:42px;border-radius:14px;background:var(--green);color:white;display:grid;place-items:center;font-weight:800;font-size:21px}.brand b{font-size:19px}.brand small{display:block;color:var(--muted);font-size:11px}.back{color:var(--green);text-decoration:none;font-size:13px}.card{background:white;border:1px solid var(--line);border-radius:22px;padding:25px;box-shadow:0 12px 35px #283b2810}.avatar{width:66px;height:66px;border-radius:50%;background:var(--pale);display:grid;place-items:center;color:var(--green);font-size:30px;margin-bottom:14px}h1{font-size:23px;margin:0 0 8px}p{color:var(--muted);font-size:13px;line-height:2}.field{display:block;font-size:12px;margin:15px 0 7px}input{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px;outline:none;background:#fcfdfb}input:focus{border-color:var(--green)}.btn{width:100%;border:0;border-radius:12px;background:var(--green);color:white;padding:13px;margin-top:18px;font-weight:600;cursor:pointer}.secondary{background:#f1f5ef;color:var(--green)}.hint{font-size:11px;color:#8c958c;background:#f7f9f6;border-radius:12px;padding:12px;margin-top:16px;line-height:1.9}.profile{background:#f6f9f5;border:1px solid var(--line);border-radius:15px;padding:18px;margin:20px 0}.phone{direction:ltr;text-align:right;color:var(--muted)}.hidden{display:none}.error{color:#b54747;font-size:12px;min-height:20px}
+</style>
+</head>
+<body><main class="wrap">
+<div class="top"><div class="brand"><div class="logo">ش</div><div><b>شوکو لایف</b><small>حساب کاربری</small></div></div><a class="back" href="index.html">← بازگشت به فروشگاه</a></div>
+<section class="card">
+<div id="authView">
+<div class="avatar">♙</div><h1>ورود یا ثبت‌نام</h1><p>برای ساخت حساب آزمایشی، نام و شماره موبایلت رو وارد کن.</p>
+<label class="field" for="name">نام</label><input id="name" placeholder="مثلاً علی" autocomplete="name">
+<label class="field" for="phone">شماره موبایل</label><input id="phone" placeholder="09xxxxxxxxx" inputmode="tel" maxlength="11" autocomplete="tel">
+<div class="error" id="error"></div><button class="btn" id="continue">ادامه</button>
+<div class="hint">نسخه آزمایشی است؛ پیامک واقعی ارسال نمی‌شود. برای تست، کد تأیید <b>123456</b> است.</div>
+</div>
+<div id="otpView" class="hidden"><div class="avatar">✉</div><h1>تأیید شماره موبایل</h1><p id="sentTo"></p><label class="field" for="code">کد یک‌بارمصرف</label><input id="code" placeholder="123456" inputmode="numeric" maxlength="6"><div class="error" id="otpError"></div><button class="btn" id="verify">تأیید و ورود</button><button class="btn secondary" id="back">ویرایش شماره</button><div class="hint">کد تست: <b>123456</b></div></div>
+<div id="profileView" class="hidden"><div class="avatar">♙</div><h1>پروفایل من</h1><p>خوش اومدی! حساب آزمایشی تو فعاله.</p><div class="profile"><b id="profileName"></b><p class="phone" id="profilePhone"></p><small style="color:#71836f">وضعیت: وارد شده</small></div><button class="btn" id="logout">خروج از حساب</button></div>
+</section></main>
+<script>
+const $=id=>document.getElementById(id);
+let pending={name:'',phone:''};
+function readUser(){try{return JSON.parse(localStorage.getItem('shokoDemoUser')||'null')}catch(e){return null}}
+function show(view){['authView','otpView','profileView'].forEach(id=>$(id).classList.toggle('hidden',id!==view))}
+function render(){const u=readUser();if(u){$('profileName').textContent=u.name;$('profilePhone').textContent=u.phone;show('profileView')}else show('authView')}
+$('continue').onclick=()=>{const name=$('name').value.trim(),phone=$('phone').value.trim();$('error').textContent='';if(!name){$('error').textContent='نامت رو وارد کن.';return}if(!/^09\d{9}$/.test(phone)){$('error').textContent='شماره موبایل باید ۱۱ رقم و با 09 شروع بشه.';return}pending={name,phone};$('sentTo').textContent='کد آزمایشی برای '+phone+'؛ پیامکی ارسال نشده.';show('otpView')};
+$('verify').onclick=()=>{if($('code').value.trim()!=='123456'){$('otpError').textContent='کد واردشده اشتباهه.';return}localStorage.setItem('shokoDemoUser',JSON.stringify(pending));render()};
+$('back').onclick=()=>show('authView');
+$('logout').onclick=()=>{localStorage.removeItem('shokoDemoUser');$('name').value='';$('phone').value='';$('code').value='';render()};
+render();
+</script></body></html>
