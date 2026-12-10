@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شوکو لایف | خرید روزمره، ساده‌تر</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--ink:#20251f;--muted:#7d857d;--green:#52785c;--pale:#eef4ed;--line:#e9ede7;--cream:#fbfcf9;--orange:#f0a45e}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Vazirmatn, sans-serif}button,input{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:1180px;margin:auto;padding:0 22px}
+.top{background:#eaf1e8;color:#49664e;text-align:center;padding:8px;font-size:12px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.head{height:78px;display:flex;align-items:center;gap:28px}.brand{display:flex;align-items:center;gap:9px;min-width:170px}.logo{width:42px;height:42px;border-radius:14px;background:var(--green);color:white;display:grid;place-items:center;font-size:21px;font-weight:800}.brand b{font-size:20px}.brand small{display:block;color:var(--muted);font-size:10px;margin-top:-3px}.search{flex:1;position:relative}.search input{width:100%;border:1px solid var(--line);background:#f8faf7;border-radius:13px;padding:13px 45px 13px 15px;outline:none}.search:before{content:'⌕';position:absolute;right:16px;top:7px;font-size:27px;color:#879286}.actions{display:flex;gap:10px}.iconbtn{background:#f4f7f2;border-radius:12px;padding:10px 13px;color:#39483a;font-size:13px}.nav{display:flex;gap:27px;padding:0 0 15px;font-size:13px;color:#69736a}.nav a{color:inherit;text-decoration:none}.nav a:hover{color:var(--green)}
+.hero{margin:26px auto 34px;border-radius:25px;overflow:hidden;background:#f8eee3;position:relative;line-height:0;box-shadow:0 14px 34px #51331b12}.hero a{display:block;line-height:0}.hero img{display:block;width:100%;height:auto;object-fit:contain}.eyebrow{color:var(--green);font-size:13px;font-weight:700}.hero h1{font-size:36px;line-height:1.5;margin:12px 0}.hero p{color:#69756a;line-height:2;font-size:14px;max-width:470px}.primary{background:var(--green);color:white;border-radius:12px;padding:12px 22px;font-weight:600}.hero-art{height:245px;display:flex;align-items:center;justify-content:center;gap:12px;position:relative}.jar{width:118px;height:150px;border-radius:24px 24px 30px 30px;background:linear-gradient(135deg,#d9a36e,#f2d5a5);box-shadow:0 20px 35px #8a795333;position:relative;transform:rotate(-7deg)}.jar:before{content:'';position:absolute;top:-13px;left:12px;right:12px;height:20px;border-radius:7px;background:#6c795b}.jar:after{content:'SHOKO\\A LIFE';white-space:pre;position:absolute;top:55px;left:0;right:0;text-align:center;color:#66523d;font-weight:800;line-height:1.6}.jar.two{height:125px;width:100px;background:linear-gradient(135deg,#e8d9bd,#fff0cf);transform:rotate(8deg)}.jar.two:before{background:#c78d60}.jar.three{height:170px;width:90px;background:linear-gradient(135deg,#a8c1a0,#e0ead9);transform:rotate(4deg)}.jar.three:before{background:#718c70}
+.section{margin:38px auto}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin-bottom:18px}.sectionhead h2{font-size:21px;margin:0}.sectionhead p{font-size:12px;color:var(--muted);margin:5px 0 0}.more{color:var(--green);font-size:13px;background:none}
+.categories{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.cat{background:linear-gradient(145deg,#fff 0%,#f8faf6 100%);border:1px solid var(--line);border-radius:20px;padding:18px 17px;min-height:112px;display:flex;align-items:center;gap:14px;text-align:right;transition:transform .22s,box-shadow .22s,border-color .22s;position:relative;overflow:hidden}.cat:after{content:"";position:absolute;width:90px;height:90px;border-radius:50%;background:#eef4ed;left:-34px;bottom:-48px;opacity:.75;transition:transform .25s}.cat:hover{transform:translateY(-4px);border-color:#c8d8c7;box-shadow:0 12px 25px #344b3512}.cat:hover:after{transform:scale(1.35)}.cat .emoji{width:58px;height:58px;flex:0 0 58px;background:var(--pale);border-radius:18px;display:grid;place-items:center;font-size:28px;box-shadow:inset 0 0 0 1px #e5eee3}.cat b{font-size:14px;display:block}.cat small{display:block;color:var(--muted);margin-top:5px;font-size:11px;line-height:1.8}.cat .cat-arrow{margin-right:auto;color:#8da28e;font-size:18px;position:relative;z-index:1}
+.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:18px}.chip{padding:8px 15px;border-radius:30px;background:#fff;border:1px solid var(--line);color:#69736a;font-size:12px}.chip.active{background:var(--green);color:#fff;border-color:var(--green)}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.product{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;position:relative}.pic{height:178px;display:grid;place-items:center;background:#f4f6f1;position:relative}.product:nth-child(4n+2) .pic{background:#f7f0e8}.product:nth-child(4n+3) .pic{background:#eef3f4}.product:nth-child(4n+4) .pic{background:#f5f0f3}.pack{width:90px;height:118px;border-radius:17px 17px 22px 22px;background:linear-gradient(135deg,#d7a66f,#f4d8ac);box-shadow:0 12px 18px #5552;position:relative}.pack:before{content:'';position:absolute;top:-8px;left:12px;right:12px;height:14px;border-radius:5px;background:#6f795b}.pack:after{content:attr(data-label);position:absolute;top:45px;left:5px;right:5px;text-align:center;font-size:11px;font-weight:800;color:#594a39}.product:nth-child(3n) .pack{background:linear-gradient(135deg,#a9c5a5,#e5efdc)}.product:nth-child(3n+1) .pack{background:linear-gradient(135deg,#dfb6a1,#f5e0cb)}.tag{position:absolute;top:12px;right:12px;background:#fff;border-radius:20px;padding:5px 9px;font-size:10px;color:var(--green)}.pinfo{padding:14px}.pinfo h3{font-size:13px;margin:0 0 7px}.desc{font-size:10px;color:var(--muted);height:18px}.price{display:flex;align-items:center;justify-content:space-between;margin-top:12px}.price b{font-size:14px}.price small{font-size:10px;color:var(--muted)}.add{background:var(--pale);color:var(--green);border-radius:10px;width:34px;height:34px;font-size:21px}.benefits{background:#f0f4ee;border-radius:20px;padding:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.benefit{display:flex;align-items:center;gap:12px}.benefit span{font-size:24px}.benefit b{font-size:12px;display:block}.benefit small{font-size:10px;color:var(--muted)}
+footer{background:#243329;color:#e8eee7;margin-top:55px;padding:38px 0 22px}.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}.footgrid p,.footgrid a{font-size:12px;color:#b9c6b8;line-height:2;text-decoration:none}.footgrid h3{font-size:14px}.copy{border-top:1px solid #ffffff22;margin-top:25px;padding-top:17px;color:#aab8a9;font-size:10px}
+.overlay{position:fixed;inset:0;background:#14201866;z-index:10;display:none}.overlay.show{display:block}.drawer{position:absolute;left:0;top:0;height:100%;width:min(420px,92vw);background:#fff;padding:22px;overflow:auto}.drawerhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.close{background:#f2f5f0;border-radius:10px;padding:8px 12px}.cartrow{display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-bottom:1px solid var(--line);font-size:13px}.qty{display:flex;align-items:center;gap:9px}.qty button{background:var(--pale);color:var(--green);border-radius:7px;width:25px;height:25px}.total{display:flex;justify-content:space-between;margin:22px 0;font-weight:700}.empty{text-align:center;color:var(--muted);padding:45px 10px}.modalinput{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;margin:8px 0 14px}.toast{position:fixed;bottom:20px;right:50%;transform:translateX(50%);background:#263b2b;color:#fff;padding:11px 20px;border-radius:12px;z-index:20;opacity:0;pointer-events:none;transition:.25s;font-size:12px}.toast.show{opacity:1}
+@media(max-width:800px){.head{gap:10px;height:auto;padding:13px 0;flex-wrap:wrap}.brand{min-width:0}.search{order:3;flex-basis:100%}.actions{margin-right:auto}.nav{overflow:auto;white-space:nowrap;gap:19px}.hero{margin:16px auto 26px;border-radius:16px}.hero img{width:100%;height:auto}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr);gap:11px}.pic{height:145px}.benefits{grid-template-columns:1fr}.footgrid{grid-template-columns:1fr 1fr}.footgrid>div:first-child{grid-column:1/-1}}
+@media(max-width:390px){.wrap{padding:0 14px}.brand b{font-size:17px}.iconbtn{padding:9px}.categories{gap:9px}.cat{padding:12px;gap:8px;min-height:96px}.cat .emoji{width:44px;height:44px;flex-basis:44px;font-size:23px}.cat b{font-size:12px}.cat small{font-size:10px}.pinfo{padding:11px}.price b{font-size:12px}}
+</style></head>
+<body>
+<div class="top">ارسال رایگان برای سفارش‌های بالای ۱٬۵۰۰٬۰۰۰ تومان ✦ خریدی راحت، با خیال آسوده</div>
+<header><div class="wrap">
+ <div class="head"><div class="brand"><div class="logo">ش</div><div><b>شوکو لایف</b><small>انتخاب‌های خوب برای زندگی روزمره</small></div></div>
+ <div class="search"><input id="search" placeholder="دنبال چه محصولی می‌گردی؟"></div>
+ <div class="actions"><button class="iconbtn" onclick="openAccount()">♙ حساب کاربری</button><button class="iconbtn" onclick="openCart()">🛒 سبد <span id="count">۰</span></button></div></div>
+ <nav class="nav"><a href="#home">خانه</a><a href="#categories">دسته‌بندی‌ها</a><a href="#products">محصولات</a><a href="#benefits">چرا شوکو لایف؟</a><a href="#footer">تماس با ما</a></nav>
+</div></header>
+<main class="wrap" id="home">
+ <section class="hero"><a href="#products" aria-label="مشاهده محصولات شوکو لایف"><img src="shoko-life-banner.png" alt="بنر اصلی شوکو لایف؛ خرید آنلاین مواد غذایی، محصولات صبحانه، شکلات و تنقلات"></a></section>
+ <section class="section" id="categories">
+ <div class="sectionhead"><div><h2>دسته‌بندی مواد غذایی</h2><p>محصولات خوراکی و صبحانه</p></div></div>
+ <div class="categories">
+ <button class="cat" onclick="filterCat('خوراکی')"><span class="emoji">🥐</span><span><b>صبحانه و خوراکی</b><small>کرم شکلات، کره مغزیجات و صبحانه</small></span><span class="cat-arrow">←</span></button>
+ <button class="cat" onclick="filterCat('خوراکی')"><span class="emoji">🍫</span><span><b>شکلات و تنقلات</b><small>خوراکی‌های خوشمزه برای هر سلیقه</small></span><span class="cat-arrow">←</span></button>
+ </div>
+ <div class="sectionhead" style="margin-top:30px"><div><h2>آرایشی و بهداشتی</h2><p>محصولات مراقبت شخصی و زیبایی</p></div></div>
+ <div class="categories">
+ <button class="cat" onclick="filterCat('آرایشی')"><span class="emoji">💄</span><span><b>آرایشی و زیبایی</b><small>انتخاب‌های جذاب برای زیبایی</small></span><span class="cat-arrow">←</span></button>
+ <button class="cat" onclick="filterCat('بهداشتی')"><span class="emoji">🧴</span><span><b>مراقبت پوست</b><small>رسیدگی روزانه و لطافت پوست</small></span><span class="cat-arrow">←</span></button>
+ <button class="cat" onclick="filterCat('بهداشتی')"><span class="emoji">🫧</span><span><b>بهداشت شخصی</b><small>محصولات کاربردی برای هر روز</small></span><span class="cat-arrow">←</span></button>
+ <button class="cat" onclick="filterCat('بهداشتی')"><span class="emoji">🧖</span><span><b>مراقبت مو</b><small>شامپو و محصولات مراقبت مو</small></span><span class="cat-arrow">←</span></button>
+ </div>
+ <div style="margin-top:18px"><button class="more" onclick="filterCat('همه')">مشاهده همه محصولات ←</button></div>
+ </section>
+ <section class="section" id="products"><div class="sectionhead"><div><h2>محصولات منتخب</h2><p>چند انتخاب جذاب برای شروع</p></div><button class="more" onclick="filterCat('همه')">مشاهده همه ←</button></div>
+ <div class="toolbar"><button class="chip active" data-cat="همه" onclick="filterCat('همه')">همه</button><button class="chip" data-cat="خوراکی" onclick="filterCat('خوراکی')">خوراکی</button><button class="chip" data-cat="آرایشی" onclick="filterCat('آرایشی')">آرایشی</button><button class="chip" data-cat="بهداشتی" onclick="filterCat('بهداشتی')">بهداشتی</button></div>
+ <div class="products" id="productGrid"></div></section>
+ <section class="section" id="benefits"><div class="benefits"><div class="benefit"><span>🚚</span><div><b>ارسال مطمئن</b><small>سفارش‌ها با دقت بسته‌بندی می‌شن</small></div></div><div class="benefit"><span>🛍️</span><div><b>خرید راحت و سریع</b><small>پیدا کردن و سفارش ساده محصولات</small></div></div><div class="benefit"><span>💚</span><div><b>انتخاب باکیفیت</b><small>محصولات کاربردی برای زندگی روزمره</small></div></div></div></section>
+</main>
+<footer id="footer"><div class="wrap"><div class="footgrid"><div><div class="brand"><div class="logo">ش</div><div><b>شوکو لایف</b><small style="color:#b9c6b8">انتخاب‌های خوب برای زندگی روزمره</small></div></div><p>تجربه‌ای ساده و دلنشین از خرید خوراکی، آرایشی و محصولات بهداشتی.</p></div><div><h3>دسترسی سریع</h3><a href="#home">صفحه اصلی</a><br><a href="#products">محصولات</a><br><a href="#categories">دسته‌بندی‌ها</a></div><div><h3>پشتیبانی</h3><p>پاسخ‌گویی به سوالات و پیگیری سفارش‌ها<br>شنبه تا پنجشنبه</p><p>شماره تماس: به‌زودی</p></div></div><div class="copy">© تمامی حقوق برای شوکو لایف محفوظ است.</div></div></footer>
+<div class="overlay" id="cartOverlay" onclick="if(event.target===this)closeCart()"><div class="drawer"><div class="drawerhead"><b>سبد خرید شما</b><button class="close" onclick="closeCart()">بستن ✕</button></div><div id="cartItems"></div><div id="cartBottom"></div></div></div>
+<div class="overlay" id="accountOverlay" onclick="if(event.target===this)closeAccount()"><div class="drawer"><div class="drawerhead"><b>حساب کاربری</b><button class="close" onclick="closeAccount()">بستن ✕</button></div><p style="font-size:13px;color:#707a70;line-height:2">برای مشاهده سفارش‌ها و مدیریت حساب، شماره موبایلت رو وارد کن.</p><label style="font-size:12px">شماره موبایل</label><input class="modalinput" id="phone" placeholder="09xxxxxxxxx" inputmode="tel"><button class="primary" style="width:100%" onclick="loginDemo()">ادامه</button><p style="font-size:10px;color:#9aa19a">نسخه نمایشی است؛ ورود پیامکی در نسخه نهایی فعال می‌شود.</p></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const products=[
+{id:1,name:'کرم فندق شکلاتی سارله',desc:'۳۵۰ گرم • محصول ترکیه',price:285000,cat:'خوراکی',label:'SARELLE',tag:'پرفروش'},
+{id:2,name:'کره فندق فندق‌بیلیک',desc:'۷۰٪ فندق • انتخاب خاص',price:420000,cat:'خوراکی',label:'FISKOBIRLIK',tag:'ویژه'},
+{id:3,name:'کره بادام‌زمینی',desc:'۶۵٪ بادام‌زمینی',price:315000,cat:'خوراکی',label:'PEANUT',tag:'محبوب'},
+{id:4,name:'شامپو مراقبت روزانه',desc:'مناسب استفاده روزانه',price:198000,cat:'بهداشتی',label:'CARE',tag:'جدید'},
+{id:5,name:'کرم مرطوب‌کننده',desc:'نرم‌کننده و آبرسان',price:245000,cat:'آرایشی',label:'SOFT',tag:'پیشنهادی'},
+{id:6,name:'ژل شست‌وشوی صورت',desc:'پاکیزگی و طراوت روزانه',price:275000,cat:'بهداشتی',label:'FRESH',tag:'محبوب'},
+{id:7,name:'بالم لب',desc:'مراقبت و لطافت لب‌ها',price:125000,cat:'آرایشی',label:'LIP CARE',tag:'اقتصادی'},
+{id:8,name:'مایع دستشویی',desc:'رایحه ملایم • حجم ۵۰۰ ml',price:98000,cat:'بهداشتی',label:'CLEAN',tag:'روزمره'}
+];
+let cart={};let active='همه';
+const fa=n=>n.toLocaleString('fa-IR');
+function render(){
+ const q=document.getElementById('search').value.trim().toLowerCase();
+ const shown=products.filter(p=>(active==='همه'||p.cat===active)&&(`${p.name} ${p.desc}`.toLowerCase().includes(q)));
+ document.getElementById('productGrid').innerHTML=shown.map(p=>`<article class="product"><div class="pic"><span class="tag">${p.tag}</span><div class="pack" data-label="${p.label}"></div></div><div class="pinfo"><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price"><div><b>${fa(p.price)} تومان</b><br><small>قیمت نمایشی</small></div><button class="add" onclick="add(${p.id})">+</button></div></div></article>`).join('')||'<p style="color:#899188">محصولی پیدا نشد.</p>';
+ document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x.dataset.cat===active));
+ document.getElementById('count').textContent=fa(Object.values(cart).reduce((a,b)=>a+b,0));
+}
+function filterCat(c){active=c;render();document.querySelector('#products').scrollIntoView({behavior:'smooth'})}
+function add(id){cart[id]=(cart[id]||0)+1;render();toast('به سبد خرید اضافه شد')}
+function openCart(){document.getElementById('cartOverlay').classList.add('show');renderCart()}
+function closeCart(){document.getElementById('cartOverlay').classList.remove('show')}
+function renderCart(){
+ const entries=Object.entries(cart).filter(([id,n])=>n>0);let total=0;
+ document.getElementById('cartItems').innerHTML=entries.length?entries.map(([id,n])=>{let p=products.find(x=>x.id==id);total+=p.price*n;return `<div class="cartrow"><div><b>${p.name}</b><br><small style="color:#899188">${fa(p.price)} تومان</small></div><div class="qty"><button onclick="change(${id},-1)">−</button>${fa(n)}<button onclick="change(${id},1)">+</button></div></div>`}).join(''):'<div class="empty">🛒<br><br>سبد خریدت هنوز خالیه.</div>';
+ document.getElementById('cartBottom').innerHTML=entries.length?`<div class="total"><span>جمع کل</span><span>${fa(total)} تومان</span></div><button class="primary" style="width:100%" onclick="checkout()">ادامه و ثبت سفارش</button><p style="font-size:10px;color:#999;text-align:center">پرداخت آنلاین در نسخه نهایی متصل می‌شود.</p>`:'';
+}
+function change(id,d){cart[id]=Math.max(0,(cart[id]||0)+d);render();renderCart()}
+function checkout(){toast('این نسخه نمایشی است؛ درگاه پرداخت هنوز متصل نیست.');}
+function openAccount(){document.getElementById('accountOverlay').classList.add('show')}
+function closeAccount(){document.getElementById('accountOverlay').classList.remove('show')}
+function loginDemo(){let p=document.getElementById('phone').value;if(!/^09\d{9}$/.test(p)){toast('شماره موبایل معتبر وارد کن');return}toast('در نسخه نمایشی، ورود پیامکی فعال نیست');}
+function toast(t){let x=document.getElementById('toast');x.textContent=t;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),2100)}
+document.getElementById('search').addEventListener('input',render);render();
+</script></body></html>
