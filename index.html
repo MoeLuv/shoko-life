@@ -18,6 +18,26 @@ footer{background:#243329;color:#e8eee7;margin-top:55px;padding:38px 0 22px}.foo
 .overlay{position:fixed;inset:0;background:#14201866;z-index:10;display:none}.overlay.show{display:block}.drawer{position:absolute;left:0;top:0;height:100%;width:min(420px,92vw);background:#fff;padding:22px;overflow:auto}.drawerhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.close{background:#f2f5f0;border-radius:10px;padding:8px 12px}.cartrow{display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-bottom:1px solid var(--line);font-size:13px}.qty{display:flex;align-items:center;gap:9px}.qty button{background:var(--pale);color:var(--green);border-radius:7px;width:25px;height:25px}.total{display:flex;justify-content:space-between;margin:22px 0;font-weight:700}.empty{text-align:center;color:var(--muted);padding:45px 10px}.modalinput{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;margin:8px 0 14px}.toast{position:fixed;bottom:20px;right:50%;transform:translateX(50%);background:#263b2b;color:#fff;padding:11px 20px;border-radius:12px;z-index:20;opacity:0;pointer-events:none;transition:.25s;font-size:12px}.toast.show{opacity:1}
 @media(max-width:800px){.dept-tabs{gap:9px}.dept-tab{padding:15px 5px;font-size:13px;min-height:160px}.dept-tab.food-tab .food-thumb,.dept-tab.beauty-tab .beauty-thumb{width:116px;height:84px;margin-bottom:8px}.dept{padding:15px;border-radius:17px}.dept .categories{grid-template-columns:repeat(2,minmax(0,1fr))}.head{gap:10px;height:auto;padding:13px 0;flex-wrap:wrap}.brand{min-width:0}.search{order:3;flex-basis:100%}.actions{margin-right:auto}.nav{overflow:auto;white-space:nowrap;gap:19px}.hero{margin:16px auto 26px;border-radius:16px}.hero img{width:100%;height:auto}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr);gap:11px}.pic{height:170px}.benefits{grid-template-columns:1fr}.footgrid{grid-template-columns:1fr 1fr}.footgrid>div:first-child{grid-column:1/-1}}
 @media(max-width:390px){.wrap{padding:0 14px}.brand b{font-size:17px}.iconbtn{padding:9px}.categories{gap:9px}.cat{padding:12px;gap:8px;min-height:96px}.cat .emoji{width:44px;height:44px;flex-basis:44px;font-size:23px}.cat b{font-size:12px}.cat small{font-size:10px}.pinfo{padding:11px}.price b{font-size:12px}}
+
+/* refreshed editorial card design */
+.dept-tab{display:flex;flex-direction:column;justify-content:flex-end;text-align:center;text-decoration:none;border:1px solid #eee5df;background:#fff;color:#39251d;border-radius:27px;padding:0 0 16px;min-height:290px;font-weight:800;font-size:19px;transition:.25s;overflow:hidden;box-shadow:0 10px 28px #51331b12;position:relative}
+.dept-tab:hover{transform:translateY(-5px);box-shadow:0 16px 34px #51331b20}
+.dept-tab.food-tab .food-thumb,.dept-tab.beauty-tab .beauty-thumb{width:100%;height:205px;margin:0 auto 12px;border-radius:0}
+.dept-tab.food-tab .dept-label,.dept-tab.beauty-tab .dept-label{font-size:19px;line-height:1.5}
+.dept-tab.food-tab .dept-label small,.dept-tab.beauty-tab .dept-label small{font-size:14px}
+.product{background:linear-gradient(180deg,#fff 0%,#fffdfb 100%);border:1px solid #eee9e5;border-radius:27px;overflow:hidden;position:relative;box-shadow:0 7px 22px #3d28120d;transition:transform .22s,box-shadow .22s}
+.product:hover{transform:translateY(-5px);box-shadow:0 16px 30px #3d28121a}
+.pic{height:250px;display:grid;place-items:center;background:#fff;position:relative}
+.pack{width:116px;height:150px}
+.pinfo{padding:15px 16px 17px}
+.pinfo h3{font-size:15px;margin:0 0 7px}
+.price{display:flex;align-items:center;justify-content:space-between;margin-top:14px;flex-wrap:wrap;gap:10px}
+.price b{font-size:15px;color:#75432f}
+.add{background:#9b593d;color:#fff;border-radius:15px;width:100%;height:47px;font-size:14px;font-weight:700}
+.tag{box-shadow:0 3px 10px #0000000c}
+.favorite{position:absolute;top:12px;left:12px;width:35px;height:35px;border-radius:50%;background:#ffffffed;color:#3d302a;font-size:20px;display:grid;place-items:center;z-index:2;box-shadow:0 3px 10px #0000000c}
+@media(max-width:800px){.dept-tab{padding:0 0 12px;font-size:14px;min-height:205px;border-radius:19px}.dept-tab.food-tab .food-thumb,.dept-tab.beauty-tab .beauty-thumb{width:100%;height:132px;margin-bottom:8px}.dept-tab.food-tab .dept-label,.dept-tab.beauty-tab .dept-label{font-size:14px}.dept-tab.food-tab .dept-label small,.dept-tab.beauty-tab .dept-label small{font-size:10px}.pic{height:190px}}
+@media(max-width:390px){.dept-tab{min-height:184px}.dept-tab.food-tab .food-thumb,.dept-tab.beauty-tab .beauty-thumb{height:112px}.pic{height:165px}}
 </style></head>
 <body>
 <div class="top">ارسال رایگان برای سفارش‌های بالای ۱٬۵۰۰٬۰۰۰ تومان ✦ خریدی راحت، با خیال آسوده</div>
@@ -84,7 +104,7 @@ const fa=n=>n.toLocaleString('fa-IR');
 function render(){
  const q=document.getElementById('search').value.trim().toLowerCase();
  const shown=products.filter(p=>(active==='همه'||p.cat===active)&&(`${p.name} ${p.desc}`.toLowerCase().includes(q)));
- document.getElementById('productGrid').innerHTML=shown.map(p=>`<article class="product"><div class="pic"><span class="tag">${p.tag}</span><div class="pack" data-label="${p.label}"></div></div><div class="pinfo"><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price"><div><b>${fa(p.price)} تومان</b><br><small>قیمت نمایشی</small></div><button class="add" onclick="add(${p.id})">+</button></div></div></article>`).join('')||'<p style="color:#899188">محصولی پیدا نشد.</p>';
+ document.getElementById('productGrid').innerHTML=shown.map(p=>`<article class="product"><div class="pic"><span class="favorite">♡</span><span class="tag">${p.tag}</span><div class="pack" data-label="${p.label}"></div></div><div class="pinfo"><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price"><div><b>${fa(p.price)} تومان</b><br><small>قیمت نمایشی</small></div><button class="add" onclick="add(${p.id})">افزودن به سبد 🛒</button></div></div></article>`).join('')||'<p style="color:#899188">محصولی پیدا نشد.</p>';
  document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x.dataset.cat===active));
  document.getElementById('count').textContent=fa(Object.values(cart).reduce((a,b)=>a+b,0));
 }
