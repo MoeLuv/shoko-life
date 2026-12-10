@@ -84,7 +84,7 @@ function renderCart(){
 }
 function change(id,d){cart[id]=Math.max(0,(cart[id]||0)+d);render();renderCart()}
 function checkout(){toast('این نسخه نمایشی است؛ درگاه پرداخت هنوز متصل نیست.');}
-function openAccount(){document.getElementById('accountOverlay').classList.add('show')}
+function openAccount(){window.location.href='account.html'}
 function closeAccount(){document.getElementById('accountOverlay').classList.remove('show')}
 function loginDemo(){let p=document.getElementById('phone').value;if(!/^09\d{9}$/.test(p)){toast('شماره موبایل معتبر وارد کن');return}toast('در نسخه نمایشی، ورود پیامکی فعال نیست');}
 function toast(t){let x=document.getElementById('toast');x.textContent=t;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),2100)}
