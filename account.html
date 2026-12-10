@@ -2,35 +2,83 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>حساب کاربری | شوکو لایف</title>
+<title>حساب کاربری | SHOKO LIFE</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
-:root{--green:#52785c;--pale:#eef4ed;--line:#e7ece5;--ink:#20251f;--muted:#7d857d}
-*{box-sizing:border-box}body{margin:0;background:#fbfcf9;color:var(--ink);font-family:Vazirmatn,sans-serif}button,input{font:inherit}.wrap{max-width:520px;margin:38px auto;padding:0 18px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.brand{display:flex;align-items:center;gap:10px}.logo{width:42px;height:42px;border-radius:14px;background:var(--green);color:white;display:grid;place-items:center;font-weight:800;font-size:21px}.brand b{font-size:19px}.brand small{display:block;color:var(--muted);font-size:11px}.back{color:var(--green);text-decoration:none;font-size:13px}.card{background:white;border:1px solid var(--line);border-radius:22px;padding:25px;box-shadow:0 12px 35px #283b2810}.avatar{width:66px;height:66px;border-radius:50%;background:var(--pale);display:grid;place-items:center;color:var(--green);font-size:30px;margin-bottom:14px}h1{font-size:23px;margin:0 0 8px}p{color:var(--muted);font-size:13px;line-height:2}.field{display:block;font-size:12px;margin:15px 0 7px}input{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px;outline:none;background:#fcfdfb}input:focus{border-color:var(--green)}.btn{width:100%;border:0;border-radius:12px;background:var(--green);color:white;padding:13px;margin-top:18px;font-weight:600;cursor:pointer}.secondary{background:#f1f5ef;color:var(--green)}.hint{font-size:11px;color:#8c958c;background:#f7f9f6;border-radius:12px;padding:12px;margin-top:16px;line-height:1.9}.profile{background:#f6f9f5;border:1px solid var(--line);border-radius:15px;padding:18px;margin:20px 0}.phone{direction:ltr;text-align:right;color:var(--muted)}.hidden{display:none}.error{color:#b54747;font-size:12px;min-height:20px}
+:root{--green:#477451;--green2:#315c3b;--pale:#edf4ed;--ink:#202820;--muted:#7d887e;--line:#e8ede7;--bg:#f5f7f4;--white:#fff;--orange:#ed9a4b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Vazirmatn,sans-serif}button,input{font:inherit}button{cursor:pointer}.hidden{display:none!important}
+.auth-wrap{max-width:460px;margin:7vh auto;padding:18px}.auth-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 15px 45px #2030200d}.brand{display:flex;align-items:center;gap:10px}.logo{width:43px;height:43px;border-radius:14px;background:var(--green);color:white;display:grid;place-items:center;font-weight:800;font-size:21px}.brand b{font-size:19px}.brand small{display:block;color:var(--muted);font-size:10px}.auth-title{font-size:23px;margin:24px 0 5px}.muted{color:var(--muted);font-size:13px;line-height:2}.field{display:block;font-size:12px;margin:15px 0 7px}input{width:100%;border:1px solid var(--line);border-radius:11px;padding:12px;background:#fcfdfb;outline:none}input:focus{border-color:var(--green)}.btn{border:0;border-radius:11px;background:var(--green);color:#fff;padding:12px 18px;font-weight:600}.btn:hover{background:var(--green2)}.btn.full{width:100%;margin-top:16px}.btn.light{background:var(--pale);color:var(--green)}.hint{font-size:11px;color:#778277;background:#f4f7f3;border-radius:11px;padding:12px;margin-top:15px;line-height:2}.error{color:#b54747;font-size:12px;min-height:20px}
+.app{min-height:100vh;display:grid;grid-template-columns:250px 1fr;max-width:1600px;margin:auto}.sidebar{background:#fff;border-left:1px solid var(--line);padding:24px 17px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column}.side-brand{padding:0 8px 25px;border-bottom:1px solid var(--line)}.side-label{font-size:10px;color:#a0a9a0;margin:25px 10px 10px}.nav{display:grid;gap:6px}.nav button{border:0;background:transparent;text-align:right;color:#68746a;padding:12px;border-radius:11px;font-size:13px;display:flex;align-items:center;gap:11px}.nav button.active,.nav button:hover{background:var(--pale);color:var(--green);font-weight:700}.nav .ico{width:22px;text-align:center;font-size:17px}.side-bottom{margin-top:auto;border-top:1px solid var(--line);padding-top:16px}.logout{color:#b94c4c!important}
+.main{min-width:0;padding:25px 32px 50px}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}.crumb{font-size:12px;color:var(--muted)}.top-actions{display:flex;align-items:center;gap:10px}.circle-btn{border:1px solid var(--line);background:#fff;width:40px;height:40px;border-radius:12px;color:#5e6b60}.mini-user{display:flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 11px;font-size:12px}.mini-avatar,.avatar{background:var(--pale);color:var(--green);display:grid;place-items:center;border-radius:50%;font-weight:800}.mini-avatar{width:30px;height:30px}.welcome{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:22px}.welcome h1{font-size:23px;margin:0 0 5px}.welcome p{margin:0;color:var(--muted);font-size:12px}.welcome-tag{background:#fff3e6;color:#a56828;border:1px solid #f7e5ce;border-radius:30px;padding:8px 13px;font-size:11px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-bottom:20px}.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;align-items:center;gap:13px}.stat-icon{width:45px;height:45px;border-radius:13px;background:var(--pale);display:grid;place-items:center;font-size:21px}.stat small{display:block;color:var(--muted);font-size:11px}.stat b{display:block;font-size:20px;margin-top:3px}
+.content-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(250px,1fr);gap:17px}.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;margin-bottom:17px;min-width:0}.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.panel-head h2{font-size:15px;margin:0}.subtle-link{border:0;background:none;color:var(--green);font-size:11px}.empty-orders{border:1px dashed #dfe7de;border-radius:13px;padding:26px 12px;text-align:center}.empty-icon{font-size:28px}.empty-orders b{display:block;font-size:13px;margin:7px}.empty-orders p{font-size:11px;color:var(--muted);margin:0 0 12px}.shortcuts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.shortcut{border:1px solid var(--line);border-radius:13px;padding:14px;text-align:right;background:#fff;display:flex;align-items:center;gap:10px;color:var(--ink)}.shortcut:hover{border-color:#b9cdb9;background:#fbfdfb}.shortcut span{font-size:20px}.shortcut b{font-size:11px;display:block}.shortcut small{font-size:10px;color:var(--muted)}.profile-line{display:flex;align-items:center;gap:12px}.avatar{width:53px;height:53px;font-size:23px}.profile-line b{font-size:13px}.profile-line small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.status{display:inline-flex;align-items:center;gap:5px;color:var(--green);font-size:10px;background:var(--pale);padding:5px 9px;border-radius:20px;margin-top:10px}.status:before{content:'';width:6px;height:6px;border-radius:50%;background:#55a366}.profile-details{border-top:1px solid var(--line);margin-top:16px;padding-top:13px;display:flex;justify-content:space-between;font-size:11px}.profile-details span{color:var(--muted)}.promo{background:linear-gradient(120deg,#315d3c,#56835e);color:#fff;border-radius:16px;padding:19px;position:relative;overflow:hidden}.promo:after{content:'✦';position:absolute;font-size:100px;opacity:.1;left:12px;top:-20px}.promo b{font-size:14px}.promo p{font-size:11px;color:#e3eee3;line-height:2;max-width:230px}.promo button{background:#fff;color:var(--green);border:0;border-radius:9px;padding:8px 12px;font-size:11px;font-weight:700}
+.view-title{font-size:21px;margin:4px 0 5px}.view-description{color:var(--muted);font-size:12px;margin:0 0 20px}.form-row{margin:12px 0}.form-row label{display:block;font-size:11px;margin-bottom:7px}.form-actions{display:flex;gap:8px;flex-wrap:wrap}.mobile-menu{display:none}
+@media(max-width:1000px){.app{grid-template-columns:210px 1fr}.main{padding:22px}.content-grid{grid-template-columns:1fr}.stats{gap:10px}.stat{padding:13px}}
+@media(max-width:700px){.app{display:block}.sidebar{position:fixed;z-index:20;right:-270px;top:0;width:250px;transition:right .2s;box-shadow:-10px 0 35px #0001}.sidebar.open{right:0}.main{padding:16px 14px 35px}.mobile-menu{display:inline-grid}.topbar{margin-bottom:20px}.welcome h1{font-size:19px}.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:1/-1}.stat b{font-size:17px}.content-grid{display:block}.shortcuts{grid-template-columns:1fr 1fr}.mini-user .user-name{display:none}.welcome-tag{font-size:10px}.panel{padding:15px}}
 </style>
 </head>
-<body><main class="wrap">
-<div class="top"><div class="brand"><div class="logo">ش</div><div><b>شوکو لایف</b><small>حساب کاربری</small></div></div><a class="back" href="index.html">← بازگشت به فروشگاه</a></div>
-<section class="card">
-<div id="authView">
-<div class="avatar">♙</div><h1>ورود یا ثبت‌نام</h1><p>برای ساخت حساب آزمایشی، نام و شماره موبایلت رو وارد کن.</p>
-<label class="field" for="name">نام</label><input id="name" placeholder="مثلاً علی" autocomplete="name">
-<label class="field" for="phone">شماره موبایل</label><input id="phone" placeholder="09xxxxxxxxx" inputmode="tel" maxlength="11" autocomplete="tel">
-<div class="error" id="error"></div><button class="btn" id="continue">ادامه</button>
-<div class="hint">نسخه آزمایشی است؛ پیامک واقعی ارسال نمی‌شود. برای تست، کد تأیید <b>123456</b> است.</div>
+<body>
+<section id="authShell" class="auth-wrap hidden"><div class="auth-card">
+<div class="brand"><div class="logo">ش</div><div><b>SHOKO LIFE</b><small>خرید روزمره، ساده‌تر</small></div></div>
+<div id="authView"><h1 class="auth-title">ورود به حساب کاربری</h1><p class="muted">برای ورود یا ساخت حساب شوکو لایف، اطلاعاتت رو وارد کن.</p><label class="field" for="name">نام و نام خانوادگی</label><input id="name" placeholder="مثلاً علی رضایی"><label class="field" for="phone">شماره موبایل</label><input id="phone" placeholder="09xxxxxxxxx" inputmode="tel" maxlength="11"><div class="error" id="error"></div><button class="btn full" id="continue">ادامه</button><div class="hint">نسخه آزمایشی است؛ پیامک واقعی ارسال نمی‌شود. کد تست: <b>123456</b></div></div>
+<div id="otpView" class="hidden"><h1 class="auth-title">تأیید شماره موبایل</h1><p class="muted" id="sentTo"></p><label class="field" for="code">کد یک‌بارمصرف</label><input id="code" placeholder="123456" inputmode="numeric" maxlength="6"><div class="error" id="otpError"></div><button class="btn full" id="verify">تأیید و ورود</button><button class="btn light full" id="back">ویرایش شماره</button><div class="hint">کد آزمایشی: <b>123456</b></div></div>
+</div></section>
+<div id="dashboard" class="app hidden">
+<aside class="sidebar" id="sidebar">
+<div class="side-brand"><div class="brand"><div class="logo">ش</div><div><b>SHOKO LIFE</b><small>پنل مشتریان</small></div></div></div>
+<div class="side-label">حساب کاربری</div>
+<nav class="nav">
+<button class="active" data-view="overview"><span class="ico">▦</span> نمای کلی</button>
+<button data-view="orders"><span class="ico">▤</span> سفارش‌های من</button>
+<button data-view="favorites"><span class="ico">♡</span> علاقه‌مندی‌ها</button>
+<button data-view="addresses"><span class="ico">⌖</span> آدرس‌های من</button>
+<button data-view="profile"><span class="ico">♙</span> اطلاعات حساب</button>
+</nav>
+<div class="side-label">پشتیبانی</div><nav class="nav"><button data-view="support"><span class="ico">؟</span> راهنمایی و پشتیبانی</button></nav>
+<div class="side-bottom"><nav class="nav"><button class="logout" id="logout"><span class="ico">⇥</span> خروج از حساب</button></nav></div>
+</aside>
+<main class="main">
+<div class="topbar"><div class="crumb"><button class="circle-btn mobile-menu" id="menuBtn">☰</button> پنل کاربری / <span id="crumbName">نمای کلی</span></div><div class="top-actions"><button class="circle-btn" title="اعلان‌ها">♧</button><div class="mini-user"><div class="mini-avatar">♙</div><span class="user-name" id="topName">کاربر شوکو</span></div></div></div>
+<div id="overviewView">
+<div class="welcome"><div><h1 id="welcomeName">سلام، خوش اومدی 👋</h1><p>از اینجا می‌تونی حساب و خریدهای خودت رو مدیریت کنی.</p></div><span class="welcome-tag">✦ پنل اختصاصی مشتریان</span></div>
+<div class="stats">
+<div class="stat"><div class="stat-icon">🛍️</div><div><small>کل سفارش‌ها</small><b>۰</b></div></div>
+<div class="stat"><div class="stat-icon">♡</div><div><small>علاقه‌مندی‌ها</small><b>۰</b></div></div>
+<div class="stat"><div class="stat-icon">🎁</div><div><small>امتیاز وفاداری</small><b>۰</b></div></div>
 </div>
-<div id="otpView" class="hidden"><div class="avatar">✉</div><h1>تأیید شماره موبایل</h1><p id="sentTo"></p><label class="field" for="code">کد یک‌بارمصرف</label><input id="code" placeholder="123456" inputmode="numeric" maxlength="6"><div class="error" id="otpError"></div><button class="btn" id="verify">تأیید و ورود</button><button class="btn secondary" id="back">ویرایش شماره</button><div class="hint">کد تست: <b>123456</b></div></div>
-<div id="profileView" class="hidden"><div class="avatar">♙</div><h1>پروفایل من</h1><p>خوش اومدی! حساب آزمایشی تو فعاله.</p><div class="profile"><b id="profileName"></b><p class="phone" id="profilePhone"></p><small style="color:#71836f">وضعیت: وارد شده</small></div><button class="btn" id="logout">خروج از حساب</button></div>
-</section></main>
+<div class="content-grid"><div>
+<section class="panel"><div class="panel-head"><h2>آخرین سفارش‌ها</h2><button class="subtle-link" data-go="orders">مشاهده همه ←</button></div><div class="empty-orders"><div class="empty-icon">📦</div><b>هنوز سفارشی ثبت نکردی</b><p>وقتی خریدی انجام بدی، وضعیت سفارشت اینجا نمایش داده می‌شه.</p><button class="btn" onclick="location.href='index.html#products'">شروع خرید</button></div></section>
+<section class="panel"><div class="panel-head"><h2>دسترسی سریع</h2></div><div class="shortcuts"><button class="shortcut" data-go="orders"><span>🛍️</span><div><b>پیگیری سفارش</b><small>وضعیت خریدها</small></div></button><button class="shortcut" data-go="favorites"><span>♡</span><div><b>علاقه‌مندی‌ها</b><small>لیست ذخیره‌شده</small></div></button><button class="shortcut" data-go="addresses"><span>📍</span><div><b>آدرس‌های من</b><small>مدیریت نشانی</small></div></button><button class="shortcut" data-go="profile"><span>👤</span><div><b>ویرایش حساب</b><small>اطلاعات شخصی</small></div></button></div></section>
+</div><div>
+<section class="panel"><div class="panel-head"><h2>اطلاعات حساب</h2><button class="subtle-link" data-go="profile">ویرایش</button></div><div class="profile-line"><div class="avatar">♙</div><div><b id="cardName"></b><small id="cardPhone"></small><span class="status">حساب فعال</span></div></div><div class="profile-details"><span>نوع حساب</span><b>مشتری شوکو لایف</b></div></section>
+<div class="promo"><b>خرید بعدی نزدیکه! 💚</b><p>محصولات مورد علاقه‌ات رو در فروشگاه شوکو لایف پیدا کن.</p><button onclick="location.href='index.html#products'">مشاهده فروشگاه</button></div>
+</div></div>
+</div>
+<div id="innerView" class="hidden"><h1 class="view-title" id="innerTitle"></h1><p class="view-description" id="innerDesc"></p><section class="panel" id="innerContent"></section></div>
+</main></div>
 <script>
-const $=id=>document.getElementById(id);
-let pending={name:'',phone:''};
+const $=id=>document.getElementById(id);let pending={name:'',phone:''};
 function readUser(){try{return JSON.parse(localStorage.getItem('shokoDemoUser')||'null')}catch(e){return null}}
-function show(view){['authView','otpView','profileView'].forEach(id=>$(id).classList.toggle('hidden',id!==view))}
-function render(){const u=readUser();if(u){$('profileName').textContent=u.name;$('profilePhone').textContent=u.phone;show('profileView')}else show('authView')}
-$('continue').onclick=()=>{const name=$('name').value.trim(),phone=$('phone').value.trim();$('error').textContent='';if(!name){$('error').textContent='نامت رو وارد کن.';return}if(!/^09\d{9}$/.test(phone)){$('error').textContent='شماره موبایل باید ۱۱ رقم و با 09 شروع بشه.';return}pending={name,phone};$('sentTo').textContent='کد آزمایشی برای '+phone+'؛ پیامکی ارسال نشده.';show('otpView')};
-$('verify').onclick=()=>{if($('code').value.trim()!=='123456'){$('otpError').textContent='کد واردشده اشتباهه.';return}localStorage.setItem('shokoDemoUser',JSON.stringify(pending));render()};
-$('back').onclick=()=>show('authView');
+function showAuth(which){$('authShell').classList.remove('hidden');$('dashboard').classList.add('hidden');$('authView').classList.toggle('hidden',which==='otp');$('otpView').classList.toggle('hidden',which!=='otp')}
+function render(){const u=readUser();if(!u){showAuth('auth');return}$('authShell').classList.add('hidden');$('dashboard').classList.remove('hidden');$('welcomeName').textContent='سلام، '+u.name+' عزیز 👋';$('topName').textContent=u.name;$('cardName').textContent=u.name;$('cardPhone').textContent=u.phone;showView('overview')}
+const pages={
+orders:['سفارش‌های من','همه خریدها و وضعیت سفارش‌هایت را از این قسمت دنبال کن.','<div class="empty-orders"><div class="empty-icon">📦</div><b>هنوز سفارشی ثبت نکردی</b><p>بعد از ثبت سفارش، جزئیات و وضعیت آن اینجا نمایش داده می‌شود.</p><button class="btn" onclick="location.href=\'index.html#products\'">رفتن به فروشگاه</button></div>'],
+favorites:['علاقه‌مندی‌های من','محصولاتی که برای خرید بعدی ذخیره می‌کنی.','<div class="empty-orders"><div class="empty-icon">♡</div><b>لیست علاقه‌مندی‌ها خالی است</b><p>به‌زودی می‌توانی محصولات محبوبت را اینجا ببینی.</p></div>'],
+addresses:['آدرس‌های من','نشانی‌های تحویل سفارش‌هایت را مدیریت کن.','<div class="empty-orders"><div class="empty-icon">📍</div><b>هنوز آدرسی ثبت نکردی</b><p>قابلیت افزودن نشانی در مرحله بعدی فعال می‌شود.</p></div>'],
+support:['راهنمایی و پشتیبانی','برای پیگیری خرید و پرسش‌هایت از راه‌های پشتیبانی استفاده کن.','<div class="empty-orders"><div class="empty-icon">💬</div><b>پشتیبانی شوکو لایف</b><p>راه‌های ارتباطی فروشگاه به‌زودی در این بخش قرار می‌گیرد.</p></div>']
+};
+function showView(view){document.querySelectorAll('.nav button[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===view));$('overviewView').classList.toggle('hidden',view!=='overview');$('innerView').classList.toggle('hidden',view==='overview');$('crumbName').textContent=view==='overview'?'نمای کلی':({orders:'سفارش‌های من',favorites:'علاقه‌مندی‌ها',addresses:'آدرس‌های من',profile:'اطلاعات حساب',support:'پشتیبانی'}[view]);$('sidebar').classList.remove('open');
+if(view==='overview')return;
+if(view==='profile'){const u=readUser();$('innerTitle').textContent='اطلاعات حساب';$('innerDesc').textContent='مشخصات حساب کاربری خودت را مشاهده و ویرایش کن.';$('innerContent').innerHTML='<div class="form-row"><label>نام و نام خانوادگی</label><input id="editName" value="'+safe(u.name)+'"></div><div class="form-row"><label>شماره موبایل</label><input value="'+safe(u.phone)+'" disabled></div><div class="form-actions"><button class="btn" onclick="saveProfile()">ذخیره تغییرات</button></div><p class="muted">تغییر شماره موبایل در نسخه متصل به پیامک انجام خواهد شد.</p>';return}
+const p=pages[view]||pages.support;$('innerTitle').textContent=p[0];$('innerDesc').textContent=p[1];$('innerContent').innerHTML=p[2]}
+function safe(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function saveProfile(){const u=readUser();u.name=$('editName').value.trim();if(!u.name){alert('نام را وارد کن');return}localStorage.setItem('shokoDemoUser',JSON.stringify(u));render()}
+$('continue').onclick=()=>{const name=$('name').value.trim(),phone=$('phone').value.trim();$('error').textContent='';if(!name){$('error').textContent='نام و نام خانوادگی را وارد کن.';return}if(!/^09\d{9}$/.test(phone)){$('error').textContent='شماره موبایل باید ۱۱ رقم و با 09 شروع شود.';return}pending={name,phone};$('sentTo').textContent='کد آزمایشی برای '+phone+'؛ پیامک واقعی ارسال نشده است.';showAuth('otp')};
+$('verify').onclick=()=>{if($('code').value.trim()!=='123456'){$('otpError').textContent='کد واردشده اشتباه است.';return}localStorage.setItem('shokoDemoUser',JSON.stringify(pending));render()};
+$('back').onclick=()=>showAuth('auth');
 $('logout').onclick=()=>{localStorage.removeItem('shokoDemoUser');$('name').value='';$('phone').value='';$('code').value='';render()};
+document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.go)));
+$('menuBtn').onclick=()=>$('sidebar').classList.toggle('open');
 render();
 </script></body></html>
