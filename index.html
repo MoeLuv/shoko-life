@@ -19,6 +19,25 @@ footer{background:#243329;color:#e8eee7;margin-top:55px;padding:38px 0 22px}.foo
 @media(max-width:800px){.dept-tabs{gap:9px}.dept-tab{padding:15px 5px;font-size:13px;min-height:160px}.dept-tab.food-tab .food-thumb,.dept-tab.beauty-tab .beauty-thumb{width:116px;height:84px;margin-bottom:8px}.dept{padding:15px;border-radius:17px}.dept .categories{grid-template-columns:repeat(2,minmax(0,1fr))}.head{gap:10px;height:auto;padding:13px 0;flex-wrap:wrap}.brand{min-width:0}.search{order:3;flex-basis:100%}.actions{margin-right:auto}.nav{overflow:auto;white-space:nowrap;gap:19px}.hero{margin:16px auto 26px;border-radius:16px}.hero img{width:100%;height:auto}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr);gap:11px}.pic{height:170px}.benefits{grid-template-columns:1fr}.footgrid{grid-template-columns:1fr 1fr}.footgrid>div:first-child{grid-column:1/-1}}
 @media(max-width:390px){.wrap{padding:0 14px}.brand b{font-size:17px}.iconbtn{padding:9px}.categories{gap:9px}.cat{padding:12px;gap:8px;min-height:96px}.cat .emoji{width:44px;height:44px;flex-basis:44px;font-size:23px}.cat b{font-size:12px}.cat small{font-size:10px}.pinfo{padding:11px}.price b{font-size:12px}}
 
+
+/* Category cards styled to match the supplied reference */
+.dept-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 30px}
+.dept-tab{display:flex;flex-direction:column;justify-content:flex-start;min-width:0;min-height:0;padding:0;overflow:hidden;border:1px solid #eee5df;border-radius:27px;text-decoration:none;color:#35251e;background:#f7eadc;box-shadow:0 8px 22px #54311a12;transition:transform .22s,box-shadow .22s}
+.dept-tab:hover{transform:translateY(-4px);box-shadow:0 14px 28px #54311a20}
+.dept-tab .food-thumb,.dept-tab .beauty-thumb,.dept-tab .care-thumb{display:block;width:100%;height:auto;aspect-ratio:1/0.86;overflow:hidden;margin:0;border-radius:0;background:#f3dfc9}
+.dept-tab .food-thumb img,.dept-tab .beauty-thumb img,.dept-tab .care-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.dept-footer{display:flex;align-items:center;gap:12px;padding:13px 14px 15px;min-height:90px;background:linear-gradient(135deg,#f8e5ce,#f4d9bc)}
+.dept-tab.beauty-tab{background:#f9e5e9;color:#4d2631}.dept-tab.beauty-tab .dept-footer{background:linear-gradient(135deg,#f9e5e9,#f5cfd9)}
+.dept-tab.care-tab{background:#e7f0e2;color:#29442a}.dept-tab.care-tab .dept-footer{background:linear-gradient(135deg,#e8f1e3,#d7e7cf)}
+.dept-icon{width:58px;height:58px;flex:0 0 58px;display:grid;place-items:center;border-radius:50%;background:#a96338;color:#fff;font-size:31px}
+.beauty-tab .dept-icon{background:#d94b78}.care-tab .dept-icon{background:#6b985d}
+.dept-label{display:block;flex:1;text-align:center;font-size:20px;font-weight:800;line-height:1.35}
+.dept-label small{display:block;font-size:14px;font-weight:600;letter-spacing:.2px;margin-top:4px;color:#74442d}
+.beauty-tab .dept-label small{color:#8b4055}.care-tab .dept-label small{color:#41633c}
+.dept-arrow{width:38px;height:38px;flex:0 0 38px;border-radius:12px;display:grid;place-items:center;background:#a96338;color:white;font-size:34px;line-height:1}
+.beauty-tab .dept-arrow{background:#d94b78}.care-tab .dept-arrow{background:#6b985d}
+@media(max-width:800px){.dept-tabs{gap:9px}.dept-tab{border-radius:19px}.dept-tab .food-thumb,.dept-tab .beauty-thumb,.dept-tab .care-thumb{aspect-ratio:1/1.05}.dept-footer{min-height:70px;padding:9px 7px;gap:5px}.dept-icon{width:34px;height:34px;flex-basis:34px;font-size:19px}.dept-label{font-size:13px}.dept-label small{font-size:9px}.dept-arrow{width:25px;height:25px;flex-basis:25px;font-size:23px;border-radius:8px}}
+
 /* refreshed editorial card design */
 .dept-tab{display:flex;flex-direction:column;justify-content:flex-end;text-align:center;text-decoration:none;border:1px solid #eee5df;background:#fff;color:#39251d;border-radius:27px;padding:0 0 16px;min-height:290px;font-weight:800;font-size:19px;transition:.25s;overflow:hidden;box-shadow:0 10px 28px #51331b12;position:relative}
 .dept-tab:hover{transform:translateY(-5px);box-shadow:0 16px 34px #51331b20}
@@ -52,9 +71,9 @@ footer{background:#243329;color:#e8eee7;margin-top:55px;padding:38px 0 22px}.foo
  <section class="section" id="categories">
  <div class="sectionhead"><div><h2>دسته‌بندی‌های شوکو لایف</h2><p>بخش موردنظرت رو انتخاب کن</p></div></div>
  <div class="dept-tabs" aria-label="دسته‌بندی اصلی">
- <a class="dept-tab food-tab" href="food.html" target="_blank" rel="noopener noreferrer"><span class="food-thumb"><img src="https://raw.githubusercontent.com/MoeLuv/shoko-life/main/food-card.jpg?v=2" alt="محصولات مواد غذایی"></span><span class="dept-label">مواد غذایی<small>SNACKS</small></span></a>
- <a class="dept-tab beauty-tab" href="beauty.html" target="_blank" rel="noopener noreferrer"><span class="beauty-thumb"><img src="beauty-card.jpg?v=1" alt="محصولات آرایشی و زیبایی"></span><span class="dept-label">آرایشی<small>BEAUTY &amp; CARE</small></span></a>
- <a class="dept-tab care-tab" href="care.html" target="_blank" rel="noopener noreferrer"><span>🫧</span>بهداشتی</a>
+ <a class="dept-tab food-tab" href="food.html" target="_blank" rel="noopener noreferrer"><span class="food-thumb"><img src="food-card.jpg?v=3" alt="محصولات مواد غذایی و تنقلات"></span><span class="dept-footer"><span class="dept-icon">♧</span><span class="dept-label">مواد غذایی<small>Food &amp; Snacks</small></span><span class="dept-arrow">›</span></span></a>
+ <a class="dept-tab beauty-tab" href="beauty.html" target="_blank" rel="noopener noreferrer"><span class="beauty-thumb"><img src="beauty-card.jpg?v=2" alt="محصولات آرایشی و زیبایی"></span><span class="dept-footer"><span class="dept-icon">✦</span><span class="dept-label">آرایشی<small>Beauty &amp; Care</small></span><span class="dept-arrow">›</span></span></a>
+ <a class="dept-tab care-tab" href="care.html" target="_blank" rel="noopener noreferrer"><span class="care-thumb"><img src="shoko-life-banner.png" alt="محصولات بهداشتی و مراقبت شخصی"></span><span class="dept-footer"><span class="dept-icon">♧</span><span class="dept-label">بهداشتی<small>Personal Care</small></span><span class="dept-arrow">›</span></span></a>
  </div>
  <div class="dept food" data-dept="food"><div class="sectionhead"><div><h2>🍫 مواد غذایی و خوراکی</h2><p>طعم‌های خوشمزه برای هر روز</p></div></div>
  <div class="categories">
