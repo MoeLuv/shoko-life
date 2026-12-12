@@ -290,13 +290,117 @@ header{background:rgba(255,255,255,.97);border-bottom:1px solid #e9eee7;box-shad
  }
 }
 
+
+/* Premium navigation bar */
+header .nav{
+ display:flex;
+ align-items:center;
+ gap:7px;
+ min-height:58px;
+ margin:0 0 13px;
+ padding:7px;
+ border:1px solid #edf1ea;
+ border-radius:17px;
+ background:linear-gradient(135deg,#f8faf7 0%,#f2f6f0 100%);
+ box-shadow:0 5px 16px rgba(39,70,42,.045),inset 0 1px 0 #ffffff;
+ color:#627064;
+ font-size:12px;
+ font-weight:700;
+}
+header .nav a{
+ position:relative;
+ display:inline-flex;
+ flex:0 0 auto;
+ align-items:center;
+ justify-content:center;
+ gap:9px;
+ min-height:42px;
+ padding:0 17px;
+ border:1px solid transparent;
+ border-radius:12px;
+ color:#5e6e60;
+ text-decoration:none;
+ white-space:nowrap;
+ transition:background .22s ease,color .22s ease,border-color .22s ease,transform .22s ease,box-shadow .22s ease;
+}
+header .nav a span{
+ display:grid;
+ place-items:center;
+ width:25px;
+ height:25px;
+ border-radius:8px;
+ background:#e8f0e5;
+ color:#52785c;
+ font-size:16px;
+ line-height:1;
+ transition:background .22s ease,color .22s ease,transform .22s ease;
+}
+header .nav a:hover{
+ color:#315f39;
+ background:#ffffff;
+ border-color:#e7eee4;
+ transform:translateY(-1px);
+ box-shadow:0 4px 10px rgba(44,76,47,.06);
+}
+header .nav a:hover span{
+ background:#dcebd8;
+ transform:scale(1.05);
+}
+header .nav a.active{
+ color:#fff;
+ background:linear-gradient(135deg,#477a4e,#2e6338);
+ border-color:#3c7044;
+ box-shadow:0 5px 13px rgba(49,95,57,.18);
+}
+header .nav a.active span{
+ color:#315f39;
+ background:#f2f7ef;
+}
+header .nav a:focus-visible{
+ outline:3px solid rgba(82,120,92,.28);
+ outline-offset:2px;
+}
+@media(max-width:800px){
+ header .nav{
+  min-height:51px;
+  gap:5px;
+  margin:0 -2px 10px;
+  padding:5px;
+  border-radius:14px;
+  overflow-x:auto;
+  overflow-y:hidden;
+  white-space:nowrap;
+  scrollbar-width:none;
+  -webkit-overflow-scrolling:touch;
+  scroll-snap-type:x proximity;
+ }
+ header .nav::-webkit-scrollbar{display:none}
+ header .nav a{
+  min-height:39px;
+  padding:0 12px;
+  gap:6px;
+  font-size:11px;
+  scroll-snap-align:start;
+ }
+ header .nav a span{
+  width:23px;
+  height:23px;
+  font-size:14px;
+ }
+}
+@media(max-width:390px){
+ header .nav{gap:3px}
+ header .nav a{padding:0 10px;font-size:10px}
+ header .nav a span{width:21px;height:21px;font-size:13px}
+}
+
 </style></head>
 <body>
 <header><div class="wrap">
  <div class="head"><div class="brand"><div class="logo">ش</div><div><b>شوکو لایف</b><small>انتخاب‌های خوب برای زندگی روزمره</small></div></div>
  <div class="search"><input id="search" placeholder="دنبال چه محصولی می‌گردی؟"><span class="search-icon">⌕</span></div>
  <div class="actions"><button class="iconbtn account-btn" onclick="openAccount()"><span class="action-symbol">♙</span> حساب کاربری</button><button class="iconbtn cart-btn" onclick="openCart()"><span class="action-symbol">🛒</span> سبد خرید <span class="cart-count" id="count">۰</span></button></div></div>
- <nav class="nav"><a href="#home"><span>⌂</span> خانه</a><a href="#categories"><span>▦</span> دسته‌بندی‌ها</a><a href="#products"><span>◇</span> محصولات</a><a href="#benefits"><span>♡</span> چرا شوکو لایف؟</a><a href="#footer"><span>☎</span> تماس با ما</a></nav>
+ <nav class="nav" aria-label="منوی اصلی"><a class="active" href="#home" aria-current="page"><span>⌂</span> خانه</a><a href="#categories"><span>▦</span> دسته‌بندی‌ها</a><a href="#products"><span>◇</span> محصولات</a><a href="#benefits"><span>♡</span> چرا شوکو لایف؟</a><a href="#footer"><span>☎</span> تماس با ما</a></nav>
 </div></header>
 <main class="wrap" id="home">
  <section class="promo-slider" id="promoSlider" aria-label="پیشنهادهای تبلیغاتی شوکو لایف">
