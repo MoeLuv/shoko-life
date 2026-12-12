@@ -219,6 +219,34 @@ header{background:rgba(255,255,255,.97);border-bottom:1px solid #e9eee7;box-shad
 }
 @media(prefers-reduced-motion:reduce){.promo-slide.active{animation:none}.promo-cta,.promo-arrow,.promo-dot{transition:none}}
 
+
+/* Refined entrance and gentle motion for promotional slides */
+.promo-slide.active .promo-copy>*{animation:promoCopyRise .68s cubic-bezier(.2,.75,.25,1) both}
+.promo-slide.active .promo-copy>*:nth-child(1){animation-delay:.06s}
+.promo-slide.active .promo-copy>*:nth-child(2){animation-delay:.13s}
+.promo-slide.active .promo-copy>*:nth-child(3){animation-delay:.21s}
+.promo-slide.active .promo-copy>*:nth-child(4){animation-delay:.3s}
+.promo-slide.active .promo-copy>*:nth-child(5){animation-delay:.38s}
+.promo-slide.active .promo-visual{animation:promoVisualReveal .78s cubic-bezier(.2,.75,.25,1) both}
+.promo-slide.active .promo-halo{animation:promoHaloAppear .9s ease-out both}
+.promo-slide.active .promo-visual>*:not(.promo-halo){animation:promoObjectRise .82s cubic-bezier(.18,.72,.25,1) both}
+.promo-slide.active .promo-visual>*:nth-child(2){animation-delay:.12s}
+.promo-slide.active .promo-visual>*:nth-child(3){animation-delay:.2s}
+.promo-slide.active .promo-visual>*:nth-child(4){animation-delay:.28s}
+.promo-slide.active .promo-visual>*:nth-child(5){animation-delay:.34s}
+.promo-slide.active .promo-visual>*:nth-child(6){animation-delay:.4s}
+.promo-slide.active .promo-cta{transition:transform .22s ease,box-shadow .22s ease}
+@keyframes promoCopyRise{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
+@keyframes promoVisualReveal{from{opacity:0;translate:0 12px;scale:.975}to{opacity:1;translate:0 0;scale:1}}
+@keyframes promoObjectRise{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}
+@keyframes promoHaloAppear{from{opacity:0;scale:.82}to{opacity:1;scale:1}}
+.promo-slide.active .cream-jar,.promo-slide.active .sarelle-jar,.promo-slide.active .bottle-front{animation:promoProductFloat 4.2s ease-in-out .85s infinite alternate}
+.promo-slide.active .cream-tube,.promo-slide.active .food-croissant,.promo-slide.active .bottle-back{animation:promoProductFloat 4.8s ease-in-out 1s infinite alternate-reverse}
+@keyframes promoProductFloat{from{translate:0 0}to{translate:0 -7px}}
+@media(prefers-reduced-motion:reduce){
+ .promo-slide.active,.promo-slide.active .promo-copy>*,.promo-slide.active .promo-visual,.promo-slide.active .promo-halo,.promo-slide.active .promo-visual>*:not(.promo-halo),.promo-slide.active .cream-jar,.promo-slide.active .sarelle-jar,.promo-slide.active .bottle-front,.promo-slide.active .cream-tube,.promo-slide.active .food-croissant,.promo-slide.active .bottle-back{animation:none!important;translate:none!important;scale:none!important}
+}
+
 </style></head>
 <body>
 <div class="top"><span class="top-mark">✦</span> ارسال رایگان برای سفارش‌های بالای ۱٬۵۰۰٬۰۰۰ تومان <span class="top-divider">|</span> خریدی راحت، با خیال آسوده <span class="top-truck">↗</span></div>
