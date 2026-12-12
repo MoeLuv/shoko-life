@@ -248,16 +248,17 @@ header{background:rgba(255,255,255,.97);border-bottom:1px solid #e9eee7;box-shad
 }
 
 
-/* Consistent image sizing for the three category cards */
+/* Make all category images match the full, tall care-card treatment */
 .dept-tabs .dept-tab .food-thumb,
 .dept-tabs .dept-tab .beauty-thumb,
 .dept-tabs .dept-tab .care-thumb{
  display:block;
- flex:0 0 205px;
+ flex:0 0 auto;
+ align-self:stretch;
  width:100%;
- height:205px;
- min-height:205px;
- aspect-ratio:auto;
+ height:auto;
+ min-height:0;
+ aspect-ratio:1 / .86;
  margin:0;
  padding:0;
  overflow:hidden;
@@ -278,18 +279,14 @@ header{background:rgba(255,255,255,.97);border-bottom:1px solid #e9eee7;box-shad
  .dept-tabs .dept-tab .food-thumb,
  .dept-tabs .dept-tab .beauty-thumb,
  .dept-tabs .dept-tab .care-thumb{
-  flex-basis:132px;
-  height:132px;
-  min-height:132px;
+  aspect-ratio:1 / 1.05;
  }
 }
 @media(max-width:390px){
  .dept-tabs .dept-tab .food-thumb,
  .dept-tabs .dept-tab .beauty-thumb,
  .dept-tabs .dept-tab .care-thumb{
-  flex-basis:112px;
-  height:112px;
-  min-height:112px;
+  aspect-ratio:1 / 1;
  }
 }
 
