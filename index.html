@@ -164,7 +164,11 @@ header{background:rgba(255,255,255,.97);border-bottom:1px solid #e9eee7;box-shad
 .promo-index{position:absolute;top:24px;left:27px;font:800 13px Arial,sans-serif;color:#8e6268;direction:ltr}
 .promo-food .promo-index{color:#9c7546}.promo-hair .promo-index{color:#6b8b67}
 .promo-index i{font-style:normal;opacity:.6}
-.promo-arrow{position:absolute;z-index:4;top:50%;transform:translateY(-50%);width:39px;height:39px;border-radius:50%;background:#ffffffd9;color:#6d4547;font-size:27px;line-height:1;display:grid;place-items:center;box-shadow:0 4px 13px #442d261a;transition:.2s}
+.promo-arrow{position:absolute;z-index:4;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:#ffffffeb;color:#6d4547;display:grid;place-items:center;box-shadow:0 4px 13px #442d261a;border:1px solid #ffffffb8;transition:background .2s,box-shadow .2s,transform .2s}
+.promo-arrow svg{display:block;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;direction:ltr}
+.promo-arrow:hover{background:#fff;box-shadow:0 6px 17px #442d2626}
+.promo-prev:hover{transform:translateY(-50%) translateX(-2px)}
+.promo-next:hover{transform:translateY(-50%) translateX(2px)}
 .promo-arrow:hover{background:#fff;transform:translateY(-50%) scale(1.08)}
 .promo-prev{left:17px}.promo-next{right:17px}
 .promo-navigation{position:absolute;z-index:5;bottom:19px;left:28px;right:28px;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
@@ -276,8 +280,8 @@ header{background:rgba(255,255,255,.97);border-bottom:1px solid #e9eee7;box-shad
     <span class="promo-index">03 <i>/ 03</i></span>
    </a>
   </div>
-  <button class="promo-arrow promo-prev" type="button" onclick="promoStep(-1)" aria-label="اسلاید قبلی">‹</button>
-  <button class="promo-arrow promo-next" type="button" onclick="promoStep(1)" aria-label="اسلاید بعدی">›</button>
+  <button class="promo-arrow promo-prev" type="button" onclick="promoStep(-1)" aria-label="اسلاید قبلی"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+  <button class="promo-arrow promo-next" type="button" onclick="promoStep(1)" aria-label="اسلاید بعدی"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
   <div class="promo-navigation">
    <div class="promo-dots" aria-label="انتخاب اسلاید">
     <button class="promo-dot active" type="button" onclick="promoGo(0)" aria-label="اسلاید اول" aria-pressed="true"></button>
