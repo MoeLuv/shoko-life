@@ -113,8 +113,8 @@ header{background:rgba(255,255,255,.97);border-bottom:1px solid #e9eee7;box-shad
 .promo-slider{position:relative;margin:26px auto 34px;border-radius:27px;overflow:hidden;box-shadow:0 15px 38px rgba(66,39,27,.11);line-height:1}
 .promo-slides{position:relative}
 .promo-slide{display:none;position:relative;min-height:385px;grid-template-columns:1.08fr .92fr;align-items:stretch;overflow:hidden;text-decoration:none;color:#4b2425}
-.promo-slide.active{display:grid;animation:promoFade .45s ease both}
-@keyframes promoFade{from{opacity:.55;transform:scale(.995)}to{opacity:1;transform:scale(1)}}
+.promo-slide.active{display:grid;animation:promoFade .82s cubic-bezier(.22,.72,.22,1) both}
+@keyframes promoFade{from{opacity:0;transform:scale(.992)}to{opacity:1;transform:scale(1)}}
 .promo-skin{background:linear-gradient(115deg,#f8eeea 0%,#f4dfe0 57%,#edcbd0 100%)}
 .promo-food{background:linear-gradient(115deg,#fbf1df 0%,#f6e3c5 55%,#edcf9f 100%);color:#542e20}
 .promo-hair{background:linear-gradient(115deg,#f1f4ec 0%,#e3ecdc 55%,#cbdcc5 100%);color:#2f4b34}
@@ -221,28 +221,28 @@ header{background:rgba(255,255,255,.97);border-bottom:1px solid #e9eee7;box-shad
 
 
 /* Refined entrance and gentle motion for promotional slides */
-.promo-slide.active .promo-copy>*{animation:promoCopyRise .68s cubic-bezier(.2,.75,.25,1) both}
+.promo-slide.active .promo-copy>*{animation:promoCopyRise .95s cubic-bezier(.22,.72,.22,1) both}
 .promo-slide.active .promo-copy>*:nth-child(1){animation-delay:.06s}
 .promo-slide.active .promo-copy>*:nth-child(2){animation-delay:.13s}
 .promo-slide.active .promo-copy>*:nth-child(3){animation-delay:.21s}
 .promo-slide.active .promo-copy>*:nth-child(4){animation-delay:.3s}
 .promo-slide.active .promo-copy>*:nth-child(5){animation-delay:.38s}
-.promo-slide.active .promo-visual{animation:promoVisualReveal .78s cubic-bezier(.2,.75,.25,1) both}
-.promo-slide.active .promo-halo{animation:promoHaloAppear .9s ease-out both}
-.promo-slide.active .promo-visual>*:not(.promo-halo){animation:promoObjectRise .82s cubic-bezier(.18,.72,.25,1) both}
+.promo-slide.active .promo-visual{animation:promoVisualReveal 1.05s cubic-bezier(.22,.72,.22,1) both}
+.promo-slide.active .promo-halo{animation:promoHaloAppear 1.15s cubic-bezier(.22,.72,.22,1) both}
+.promo-slide.active .promo-visual>*:not(.promo-halo){animation:promoObjectRise 1.05s cubic-bezier(.22,.72,.22,1) both}
 .promo-slide.active .promo-visual>*:nth-child(2){animation-delay:.12s}
 .promo-slide.active .promo-visual>*:nth-child(3){animation-delay:.2s}
 .promo-slide.active .promo-visual>*:nth-child(4){animation-delay:.28s}
 .promo-slide.active .promo-visual>*:nth-child(5){animation-delay:.34s}
 .promo-slide.active .promo-visual>*:nth-child(6){animation-delay:.4s}
 .promo-slide.active .promo-cta{transition:transform .22s ease,box-shadow .22s ease}
-@keyframes promoCopyRise{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
-@keyframes promoVisualReveal{from{opacity:0;translate:0 12px;scale:.975}to{opacity:1;translate:0 0;scale:1}}
-@keyframes promoObjectRise{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}
+@keyframes promoCopyRise{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+@keyframes promoVisualReveal{from{opacity:0;translate:0 8px;scale:.988}to{opacity:1;translate:0 0;scale:1}}
+@keyframes promoObjectRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
 @keyframes promoHaloAppear{from{opacity:0;scale:.82}to{opacity:1;scale:1}}
-.promo-slide.active .cream-jar,.promo-slide.active .sarelle-jar,.promo-slide.active .bottle-front{animation:promoProductFloat 4.2s ease-in-out .85s infinite alternate}
-.promo-slide.active .cream-tube,.promo-slide.active .food-croissant,.promo-slide.active .bottle-back{animation:promoProductFloat 4.8s ease-in-out 1s infinite alternate-reverse}
-@keyframes promoProductFloat{from{translate:0 0}to{translate:0 -7px}}
+.promo-slide.active .cream-jar,.promo-slide.active .sarelle-jar,.promo-slide.active .bottle-front{animation:promoProductFloat 6.5s ease-in-out 1.1s infinite alternate}
+.promo-slide.active .cream-tube,.promo-slide.active .food-croissant,.promo-slide.active .bottle-back{animation:promoProductFloat 7s ease-in-out 1.2s infinite alternate-reverse}
+@keyframes promoProductFloat{from{translate:0 0}to{translate:0 -4px}}
 @media(prefers-reduced-motion:reduce){
  .promo-slide.active,.promo-slide.active .promo-copy>*,.promo-slide.active .promo-visual,.promo-slide.active .promo-halo,.promo-slide.active .promo-visual>*:not(.promo-halo),.promo-slide.active .cream-jar,.promo-slide.active .sarelle-jar,.promo-slide.active .bottle-front,.promo-slide.active .cream-tube,.promo-slide.active .food-croissant,.promo-slide.active .bottle-back{animation:none!important;translate:none!important;scale:none!important}
 }
