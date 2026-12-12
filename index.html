@@ -108,6 +108,113 @@ header{background:rgba(255,255,255,.97);border-bottom:1px solid #e9eee7;box-shad
  .nav a span{font-size:15px}
 }
 
+
+/* Product-led promotional carousel */
+.promo-slider{position:relative;margin:26px auto 34px;border-radius:27px;overflow:hidden;box-shadow:0 15px 38px rgba(66,39,27,.11);line-height:1}
+.promo-slides{position:relative}
+.promo-slide{display:none;position:relative;min-height:385px;grid-template-columns:1.08fr .92fr;align-items:stretch;overflow:hidden;text-decoration:none;color:#4b2425}
+.promo-slide.active{display:grid;animation:promoFade .45s ease both}
+@keyframes promoFade{from{opacity:.55;transform:scale(.995)}to{opacity:1;transform:scale(1)}}
+.promo-skin{background:linear-gradient(115deg,#f8eeea 0%,#f4dfe0 57%,#edcbd0 100%)}
+.promo-food{background:linear-gradient(115deg,#fbf1df 0%,#f6e3c5 55%,#edcf9f 100%);color:#542e20}
+.promo-hair{background:linear-gradient(115deg,#f1f4ec 0%,#e3ecdc 55%,#cbdcc5 100%);color:#2f4b34}
+.promo-copy{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:48px 7% 58px 8%;text-align:right}
+.promo-kicker{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:800;margin-bottom:12px;color:#9d5261}
+.promo-kicker i{width:8px;height:8px;background:currentColor;border-radius:50%;box-shadow:0 0 0 5px #ffffff70}
+.promo-food .promo-kicker{color:#a66a32}.promo-hair .promo-kicker{color:#587b55}
+.promo-copy h1{font-size:clamp(27px,3.1vw,43px);font-weight:900;line-height:1.45;margin:0 0 11px;max-width:540px;letter-spacing:-.7px}
+.promo-copy p{font-size:14px;line-height:2.15;color:#725a57;margin:0 0 22px;max-width:490px}
+.promo-food .promo-copy p{color:#77614d}.promo-hair .promo-copy p{color:#5e705d}
+.promo-cta{display:inline-flex;align-items:center;gap:18px;border-radius:13px;background:#762c3b;color:white;padding:13px 19px;font-size:13px;font-weight:800;box-shadow:0 7px 17px #762c3b27;transition:transform .2s,box-shadow .2s}
+.promo-slide:hover .promo-cta{transform:translateY(-2px);box-shadow:0 10px 22px #762c3b35}
+.promo-cta b{font-size:19px;line-height:1}
+.promo-food .promo-cta{background:#8a4c25;box-shadow:0 7px 17px #8a4c2527}
+.promo-hair .promo-cta{background:#426e46;box-shadow:0 7px 17px #426e4627}
+.promo-en{font-size:9px;font-weight:800;letter-spacing:1.8px;color:#a9787e;margin-top:22px;direction:ltr}
+.promo-food .promo-en{color:#a27c50}.promo-hair .promo-en{color:#789274}
+.promo-visual{position:relative;min-height:385px;display:flex;align-items:center;justify-content:center;isolation:isolate;overflow:hidden}
+.promo-halo{position:absolute;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.43);box-shadow:0 0 0 24px rgba(255,255,255,.13),0 0 0 55px rgba(255,255,255,.10);z-index:-1}
+.promo-leaf,.food-spark,.hair-leaf{position:absolute;color:#b96c79;font-size:30px;opacity:.7}
+.leaf-one{top:58px;right:18%}.leaf-two{bottom:62px;left:16%;font-size:23px}
+.cream-jar{position:absolute;width:145px;height:170px;bottom:67px;right:31%;border-radius:28px 28px 34px 34px;background:linear-gradient(110deg,#fffaf1,#e8d3c8 55%,#fff3e9);box-shadow:18px 25px 33px #9d6a6338;transform:rotate(5deg);display:grid;place-items:center;border:1px solid #fff}
+.cream-jar:before{content:"";position:absolute;top:-19px;left:13px;right:13px;height:27px;border-radius:8px 8px 5px 5px;background:linear-gradient(90deg,#b98b62,#f3d8b4,#a77950);box-shadow:0 4px 7px #6b49352c}
+.cream-jar span,.cream-tube span{font-size:11px;text-align:center;line-height:1.55;color:#80535a;letter-spacing:1px;font-weight:700}
+.cream-jar b,.cream-tube b{font-size:13px}
+.cream-jar small,.cream-tube small{display:block;font-size:8px;letter-spacing:1px;color:#a47e7b}
+.cream-tube{position:absolute;width:88px;height:195px;bottom:58px;right:61%;border-radius:22px 22px 16px 16px;background:linear-gradient(100deg,#fefaf5,#ead6ce 65%,#fff);box-shadow:10px 18px 26px #9d6a6330;transform:rotate(-9deg);display:grid;place-items:center;border:1px solid #fff}
+.cream-tube:before{content:"";position:absolute;bottom:-13px;width:35px;height:17px;border-radius:4px 4px 8px 8px;background:#b98772}
+.promo-orbit{position:absolute;width:350px;height:130px;border:1px solid #ffffff9c;border-radius:50%;transform:rotate(-24deg);bottom:48px;right:17%;z-index:-1}
+.food-spark{color:#b77c39}.spark-one{top:65px;right:20%}.spark-two{bottom:70px;left:19%}
+.food-croissant{position:absolute;bottom:60px;left:15%;font-size:96px;filter:drop-shadow(0 17px 14px #724a3028);transform:rotate(-12deg)}
+.sarelle-jar{position:absolute;width:150px;height:190px;bottom:58px;right:35%;border-radius:28px 28px 35px 35px;background:linear-gradient(100deg,#6b3322,#9c5333 48%,#49251d);box-shadow:18px 24px 32px #57341e44;border:3px solid #e7c99c;display:grid;place-items:center;transform:rotate(5deg)}
+.sarelle-jar:before{content:"";position:absolute;top:-22px;left:8px;right:8px;height:28px;border-radius:8px;background:linear-gradient(90deg,#9c713c,#f2d18a,#8e642e);box-shadow:0 4px 8px #54311f38}
+.sarelle-jar span{background:#f4e4c6;border-radius:5px;padding:13px 12px;text-align:center;color:#5c3422;font-family:Georgia,serif;font-size:20px;line-height:1.15;box-shadow:0 3px 7px #25130e33}
+.sarelle-jar b{display:block;font-family:Arial,sans-serif;font-size:9px;letter-spacing:1.4px;margin-top:5px}
+.sarelle-jar small{display:block;font-family:Arial,sans-serif;font-size:8px;margin-top:4px}
+.food-berry{position:absolute;width:25px;height:25px;border-radius:50% 50% 45% 45%;background:radial-gradient(circle at 35% 30%,#ffb2a2,#c43a42 65%,#8c2433);box-shadow:0 5px 9px #64311f22}
+.berry-one{bottom:82px;right:23%}.berry-two{bottom:58px;right:67%;width:18px;height:18px}
+.hair-leaf{color:#6c9864}.hair-leaf.leaf-one{top:65px;right:17%}.hair-leaf.leaf-two{bottom:55px;left:18%}
+.shampoo-bottle{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center;border:1px solid #ffffffb5;box-shadow:16px 23px 28px #35563b30;line-height:1.4}
+.shampoo-bottle:before{content:"";position:absolute;top:-20px;width:42px;height:25px;border-radius:7px 7px 3px 3px;background:linear-gradient(90deg,#526e4d,#9bb58b,#496b48)}
+.shampoo-bottle span{font-size:10px;color:#3e6842;letter-spacing:1px;font-weight:700}.shampoo-bottle b{font-size:15px;letter-spacing:1.5px}.shampoo-bottle small{display:block;font-size:8px;letter-spacing:.5px}
+.bottle-front{width:130px;height:210px;bottom:53px;right:34%;border-radius:29px 29px 24px 24px;background:linear-gradient(100deg,#e6eedf,#fff 48%,#c8dabb);transform:rotate(5deg)}
+.bottle-back{width:104px;height:175px;bottom:57px;right:61%;border-radius:25px 25px 20px 20px;background:linear-gradient(100deg,#8ba982,#d6e4ca 55%,#75956d);transform:rotate(-8deg)}
+.bottle-back span{color:#fff}.bottle-back:before{background:linear-gradient(90deg,#698461,#b4c9a6,#607d59)}
+.hair-orbit{position:absolute;width:335px;height:125px;border:1px solid #ffffffa8;border-radius:50%;transform:rotate(-22deg);bottom:47px;right:18%;z-index:-1}
+.promo-index{position:absolute;top:24px;left:27px;font:800 13px Arial,sans-serif;color:#8e6268;direction:ltr}
+.promo-food .promo-index{color:#9c7546}.promo-hair .promo-index{color:#6b8b67}
+.promo-index i{font-style:normal;opacity:.6}
+.promo-arrow{position:absolute;z-index:4;top:50%;transform:translateY(-50%);width:39px;height:39px;border-radius:50%;background:#ffffffd9;color:#6d4547;font-size:27px;line-height:1;display:grid;place-items:center;box-shadow:0 4px 13px #442d261a;transition:.2s}
+.promo-arrow:hover{background:#fff;transform:translateY(-50%) scale(1.08)}
+.promo-prev{left:17px}.promo-next{right:17px}
+.promo-navigation{position:absolute;z-index:5;bottom:19px;left:28px;right:28px;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+.promo-dots{display:flex;align-items:center;gap:7px;pointer-events:auto}
+.promo-dot{width:8px;height:8px;border-radius:30px;background:#7b4c4d65;padding:0;transition:width .25s,background .25s}
+.promo-dot.active{width:25px;background:#762c3b}
+.promo-food .promo-dot.active{background:#8a4c25}.promo-hair .promo-dot.active{background:#426e46}
+.promo-navigation-label{font-size:10px;color:#8b6d6b;font-weight:600}
+@media(max-width:800px){
+ .promo-slider{margin:16px auto 26px;border-radius:20px}
+ .promo-slide{min-height:475px;grid-template-columns:1fr;grid-template-rows:auto 205px}
+ .promo-copy{padding:28px 27px 0;justify-content:flex-start}
+ .promo-copy h1{font-size:27px;line-height:1.55;margin-bottom:7px}
+ .promo-copy p{font-size:12px;line-height:1.95;margin-bottom:14px;max-width:95%}
+ .promo-kicker{font-size:11px;margin-bottom:8px}
+ .promo-cta{font-size:11px;padding:11px 15px}
+ .promo-en{font-size:8px;margin-top:12px}
+ .promo-visual{min-height:205px}
+ .promo-halo{width:180px;height:180px}
+ .cream-jar{width:98px;height:115px;bottom:25px;right:34%}
+ .cream-jar:before{top:-13px;height:20px}
+ .cream-jar span{font-size:8px}.cream-jar b{font-size:10px}
+ .cream-tube{width:61px;height:132px;bottom:23px;right:61%}
+ .cream-tube span{font-size:8px}.cream-tube b{font-size:9px}
+ .promo-orbit{width:230px;height:80px;bottom:18px}
+ .food-croissant{font-size:67px;bottom:24px;left:15%}
+ .sarelle-jar{width:105px;height:130px;bottom:22px;right:36%}
+ .sarelle-jar:before{top:-16px;height:21px}
+ .sarelle-jar span{font-size:14px;padding:9px 8px}
+ .shampoo-bottle.bottle-front{width:88px;height:140px;bottom:20px;right:36%}
+ .shampoo-bottle.bottle-back{width:70px;height:118px;bottom:24px;right:61%}
+ .shampoo-bottle:before{top:-14px;width:31px;height:18px}
+ .shampoo-bottle span{font-size:8px}.shampoo-bottle b{font-size:11px}
+ .hair-orbit{width:230px;height:80px;bottom:18px}
+ .promo-arrow{width:32px;height:32px;font-size:22px;top:42%}
+ .promo-prev{left:10px}.promo-next{right:10px}
+ .promo-navigation{bottom:12px;left:17px;right:17px}
+ .promo-navigation-label{font-size:9px}
+ .promo-index{top:14px;left:16px;font-size:11px}
+}
+@media(max-width:390px){
+ .promo-slide{min-height:490px;grid-template-rows:auto 205px}
+ .promo-copy{padding:26px 22px 0}
+ .promo-copy h1{font-size:24px}
+ .promo-copy p{font-size:11px}
+ .promo-arrow{top:44%;width:29px;height:29px}
+ .promo-navigation-label{font-size:8px}
+}
+@media(prefers-reduced-motion:reduce){.promo-slide.active{animation:none}.promo-cta,.promo-arrow,.promo-dot{transition:none}}
+
 </style></head>
 <body>
 <div class="top"><span class="top-mark">✦</span> ارسال رایگان برای سفارش‌های بالای ۱٬۵۰۰٬۰۰۰ تومان <span class="top-divider">|</span> خریدی راحت، با خیال آسوده <span class="top-truck">↗</span></div>
@@ -118,7 +225,68 @@ header{background:rgba(255,255,255,.97);border-bottom:1px solid #e9eee7;box-shad
  <nav class="nav"><a href="#home"><span>⌂</span> خانه</a><a href="#categories"><span>▦</span> دسته‌بندی‌ها</a><a href="#products"><span>◇</span> محصولات</a><a href="#benefits"><span>♡</span> چرا شوکو لایف؟</a><a href="#footer"><span>☎</span> تماس با ما</a></nav>
 </div></header>
 <main class="wrap" id="home">
- <section class="hero"><a href="#products" aria-label="مشاهده محصولات شوکو لایف"><img src="shoko-life-banner.png" alt="بنر اصلی شوکو لایف؛ خرید آنلاین مواد غذایی، محصولات صبحانه، شکلات و تنقلات"></a></section>
+ <section class="promo-slider" id="promoSlider" aria-label="پیشنهادهای تبلیغاتی شوکو لایف">
+  <div class="promo-slides">
+   <a class="promo-slide promo-skin active" href="#product-5" onclick="goToPromoProduct(5);return false;" aria-label="مشاهده کرم مرطوب‌کننده">
+    <div class="promo-copy">
+     <span class="promo-kicker"><i></i> پیشنهاد مراقبت پوست</span>
+     <h1>پوستت خشکه؟</h1>
+     <p>با یک مرطوب‌کننده خوب، لطافت رو به پوستت برگردون. مراقبت روزانه رو از همین‌جا شروع کن.</p>
+     <span class="promo-cta">مشاهده کرم مرطوب‌کننده <b>←</b></span>
+     <small class="promo-en">SHOKO BEAUTY · DAILY SKINCARE</small>
+    </div>
+    <div class="promo-visual skin-visual" aria-hidden="true">
+     <span class="promo-halo"></span><span class="promo-leaf leaf-one">✦</span><span class="promo-leaf leaf-two">✧</span>
+     <div class="cream-tube"><span>SOFT<br><b>MOISTURE</b><small>daily cream</small></span></div>
+     <div class="cream-jar"><span>SHOKO<br><b>HYDRATING</b><small>skin care</small></span></div>
+     <span class="promo-orbit"></span>
+    </div>
+    <span class="promo-index">01 <i>/ 03</i></span>
+   </a>
+   <a class="promo-slide promo-food" href="#product-1" onclick="goToPromoProduct(1);return false;" aria-label="مشاهده کرم فندق شکلاتی سارله">
+    <div class="promo-copy">
+     <span class="promo-kicker"><i></i> پیشنهاد خوشمزه شوکو</span>
+     <h1>صبحونه‌ات رو خوشمزه‌تر کن!</h1>
+     <p>یه طعم شکلاتی و فندقی برای شروع یک روز دلچسب؛ کرم فندق شکلاتی سارله رو امتحان کن.</p>
+     <span class="promo-cta">خرید کرم شکلاتی سارله <b>←</b></span>
+     <small class="promo-en">SHOKO FOOD · SWEET MOMENTS</small>
+    </div>
+    <div class="promo-visual food-visual" aria-hidden="true">
+     <span class="promo-halo"></span><span class="food-spark spark-one">✦</span><span class="food-spark spark-two">✧</span>
+     <div class="food-croissant">🥐</div>
+     <div class="sarelle-jar"><span>Sarelle<br><b>HAZELNUT</b><small>choco spread</small></span></div>
+     <div class="food-berry berry-one"></div><div class="food-berry berry-two"></div>
+    </div>
+    <span class="promo-index">02 <i>/ 03</i></span>
+   </a>
+   <a class="promo-slide promo-hair" href="#product-4" onclick="goToPromoProduct(4);return false;" aria-label="مشاهده شامپو مراقبت روزانه">
+    <div class="promo-copy">
+     <span class="promo-kicker"><i></i> روتین مراقبت مو</span>
+     <h1>موهات به یه رسیدگی تازه نیاز دارن؟</h1>
+     <p>با انتخاب محصولات مراقبت مو، روتین روزانه‌ات رو ساده‌تر و دلپذیرتر کن.</p>
+     <span class="promo-cta">مشاهده شامپو مراقبت روزانه <b>←</b></span>
+     <small class="promo-en">SHOKO CARE · FRESH EVERY DAY</small>
+    </div>
+    <div class="promo-visual hair-visual" aria-hidden="true">
+     <span class="promo-halo"></span><span class="hair-leaf leaf-one">✦</span><span class="hair-leaf leaf-two">✧</span>
+     <div class="shampoo-bottle bottle-back"><span>FRESH<br><b>CARE</b></span></div>
+     <div class="shampoo-bottle bottle-front"><span>DAILY<br><b>SHAMPOO</b><small>gentle care</small></span></div>
+     <span class="hair-orbit"></span>
+    </div>
+    <span class="promo-index">03 <i>/ 03</i></span>
+   </a>
+  </div>
+  <button class="promo-arrow promo-prev" type="button" onclick="promoStep(-1)" aria-label="اسلاید قبلی">‹</button>
+  <button class="promo-arrow promo-next" type="button" onclick="promoStep(1)" aria-label="اسلاید بعدی">›</button>
+  <div class="promo-navigation">
+   <div class="promo-dots" aria-label="انتخاب اسلاید">
+    <button class="promo-dot active" type="button" onclick="promoGo(0)" aria-label="اسلاید اول" aria-pressed="true"></button>
+    <button class="promo-dot" type="button" onclick="promoGo(1)" aria-label="اسلاید دوم" aria-pressed="false"></button>
+    <button class="promo-dot" type="button" onclick="promoGo(2)" aria-label="اسلاید سوم" aria-pressed="false"></button>
+   </div>
+   <span class="promo-navigation-label">پیشنهادهای ویژه شوکو لایف</span>
+  </div>
+ </section>
  <section class="section" id="categories">
  <div class="sectionhead"><div><h2>دسته‌بندی‌های شوکو لایف</h2><p>بخش موردنظرت رو انتخاب کن</p></div></div>
  <div class="dept-tabs" aria-label="دسته‌بندی اصلی">
@@ -174,7 +342,7 @@ const fa=n=>n.toLocaleString('fa-IR');
 function render(){
  const q=document.getElementById('search').value.trim().toLowerCase();
  const shown=products.filter(p=>(active==='همه'||p.cat===active)&&(`${p.name} ${p.desc}`.toLowerCase().includes(q)));
- document.getElementById('productGrid').innerHTML=shown.map(p=>`<article class="product"><div class="pic"><span class="favorite">♡</span><span class="tag">${p.tag}</span><div class="pack" data-label="${p.label}"></div></div><div class="pinfo"><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price"><div><b>${fa(p.price)} تومان</b><br><small>قیمت نمایشی</small></div><button class="add" onclick="add(${p.id})">افزودن به سبد 🛒</button></div></div></article>`).join('')||'<p style="color:#899188">محصولی پیدا نشد.</p>';
+ document.getElementById('productGrid').innerHTML=shown.map(p=>`<article class="product" id="product-${p.id}"><div class="pic"><span class="favorite">♡</span><span class="tag">${p.tag}</span><div class="pack" data-label="${p.label}"></div></div><div class="pinfo"><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price"><div><b>${fa(p.price)} تومان</b><br><small>قیمت نمایشی</small></div><button class="add" onclick="add(${p.id})">افزودن به سبد 🛒</button></div></div></article>`).join('')||'<p style="color:#899188">محصولی پیدا نشد.</p>';
  document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x.dataset.cat===active));
  document.getElementById('count').textContent=fa(Object.values(cart).reduce((a,b)=>a+b,0));
 }
@@ -194,5 +362,31 @@ function openAccount(){window.location.href='account.html'}
 function closeAccount(){document.getElementById('accountOverlay').classList.remove('show')}
 function loginDemo(){let p=document.getElementById('phone').value;if(!/^09\d{9}$/.test(p)){toast('شماره موبایل معتبر وارد کن');return}toast('در نسخه نمایشی، ورود پیامکی فعال نیست');}
 function toast(t){let x=document.getElementById('toast');x.textContent=t;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),2100)}
+let promoIndex=0;
+let promoTimer=null;
+function showPromo(index){
+ const slides=[...document.querySelectorAll('.promo-slide')];
+ const dots=[...document.querySelectorAll('.promo-dot')];
+ if(!slides.length)return;
+ promoIndex=(index+slides.length)%slides.length;
+ slides.forEach((slide,i)=>slide.classList.toggle('active',i===promoIndex));
+ dots.forEach((dot,i)=>{dot.classList.toggle('active',i===promoIndex);dot.setAttribute('aria-pressed',i===promoIndex?'true':'false')});
+}
+function promoGo(index){showPromo(index);resetPromoTimer()}
+function promoStep(direction){showPromo(promoIndex+direction);resetPromoTimer()}
+function resetPromoTimer(){if(promoTimer)clearInterval(promoTimer);promoTimer=setInterval(()=>showPromo(promoIndex+1),5000)}
+function goToPromoProduct(id){
+ active='همه';render();
+ const card=document.getElementById('product-'+id);
+ if(card)card.scrollIntoView({behavior:'smooth',block:'center'});
+}
+const promoSlider=document.getElementById('promoSlider');
+if(promoSlider){
+ promoSlider.addEventListener('mouseenter',()=>{if(promoTimer)clearInterval(promoTimer)});
+ promoSlider.addEventListener('mouseleave',resetPromoTimer);
+ promoSlider.addEventListener('focusin',()=>{if(promoTimer)clearInterval(promoTimer)});
+ promoSlider.addEventListener('focusout',resetPromoTimer);
+ resetPromoTimer();
+}
 document.getElementById('search').addEventListener('input',render);render();
 </script></body></html>
