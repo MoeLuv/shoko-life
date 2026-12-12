@@ -57,14 +57,65 @@ footer{background:#243329;color:#e8eee7;margin-top:55px;padding:38px 0 22px}.foo
 .favorite{position:absolute;top:12px;left:12px;width:35px;height:35px;border-radius:50%;background:#ffffffed;color:#3d302a;font-size:20px;display:grid;place-items:center;z-index:2;box-shadow:0 3px 10px #0000000c}
 @media(max-width:800px){.dept-tab{padding:0 0 12px;font-size:14px;min-height:205px;border-radius:19px}.dept-tab.food-tab .food-thumb,.dept-tab.beauty-tab .beauty-thumb{width:100%;height:132px;margin-bottom:8px}.dept-tab.food-tab .dept-label,.dept-tab.beauty-tab .dept-label{font-size:14px}.dept-tab.food-tab .dept-label small,.dept-tab.beauty-tab .dept-label small{font-size:10px}.pic{height:190px}}
 @media(max-width:390px){.dept-tab{min-height:184px}.dept-tab.food-tab .food-thumb,.dept-tab.beauty-tab .beauty-thumb{height:112px}.pic{height:165px}}
+
+/* Shoko Life premium header refresh */
+.top{min-height:36px;display:flex;align-items:center;justify-content:center;gap:10px;background:#f1f5ed;color:#486b4d;font-size:12px;font-weight:600;letter-spacing:0}
+.top-mark,.top-truck{color:#648c60;font-size:15px}
+.top-divider{color:#c3cebf}
+header{background:rgba(255,255,255,.97);border-bottom:1px solid #e9eee7;box-shadow:0 8px 24px rgba(35,62,39,.045);backdrop-filter:blur(12px)}
+.head{height:88px;gap:30px}
+.brand{gap:12px;min-width:205px}
+.logo{width:50px;height:50px;border-radius:17px;background:linear-gradient(145deg,#477a4e,#285c34);box-shadow:0 7px 16px rgba(48,99,55,.2);font-size:25px}
+.brand b{font-size:22px;font-weight:800;letter-spacing:-.5px;color:#25372a}
+.brand small{font-size:10px;color:#879487;margin-top:1px}
+.search{max-width:650px}
+.search input{height:54px;border:1px solid #e2e9df;background:#f9fbf8;border-radius:18px;padding:14px 52px 14px 18px;font-size:14px;transition:.2s;box-shadow:inset 0 1px 2px rgba(20,40,20,.025)}
+.search input:focus{border-color:#8eaf8b;background:#fff;box-shadow:0 0 0 4px rgba(82,120,92,.09);outline:none}
+.search:before{display:none}
+.search-icon{position:absolute;right:19px;top:9px;color:#52785c;font-size:29px;line-height:1}
+.actions{gap:10px;align-items:center}
+.iconbtn{height:46px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 16px;border:1px solid #e7ece5;border-radius:15px;background:#fff;color:#465548;font-size:12px;font-weight:700;transition:.2s;position:relative}
+.iconbtn:hover{transform:translateY(-2px);border-color:#c8d9c5;box-shadow:0 7px 16px rgba(45,80,48,.08)}
+.action-symbol{font-size:17px;color:#52785c}
+.cart-btn{background:#315f39;color:#fff;border-color:#315f39;padding-left:18px}
+.cart-btn .action-symbol{color:#fff}
+.cart-btn:hover{background:#254e2e;border-color:#254e2e}
+.cart-count{min-width:21px;height:21px;display:inline-grid;place-items:center;border-radius:50%;background:#e6f0e2;color:#315f39;font-size:10px;font-weight:800;padding:0 5px}
+.nav{min-height:48px;align-items:center;gap:30px;padding:0 4px 12px;color:#59675a;font-size:12px;font-weight:600}
+.nav a{display:inline-flex;align-items:center;gap:7px;transition:color .2s}
+.nav a span{font-size:17px;color:#779477}
+.nav a:hover{color:#315f39}
+@media(max-width:800px){
+ .top{font-size:10px;min-height:32px;gap:6px;padding:7px 8px}
+ .head{height:auto;padding:14px 0 12px;gap:12px}
+ .brand{min-width:0;gap:8px}
+ .logo{width:43px;height:43px;border-radius:14px;font-size:22px}
+ .brand b{font-size:17px}
+ .brand small{font-size:9px}
+ .actions{gap:6px}
+ .iconbtn{height:40px;padding:0 10px;font-size:10px;border-radius:12px;gap:5px}
+ .action-symbol{font-size:15px}
+ .search{order:3;flex-basis:100%;max-width:none}
+ .search input{height:47px;border-radius:14px;font-size:12px}
+ .search-icon{top:7px;right:15px}
+ .nav{min-height:42px;padding:0 0 11px;gap:20px;font-size:11px}
+ .nav a{gap:5px}
+}
+@media(max-width:390px){
+ .brand small{display:none}
+ .iconbtn{padding:0 8px}
+ .nav{gap:16px}
+ .nav a span{font-size:15px}
+}
+
 </style></head>
 <body>
-<div class="top">ارسال رایگان برای سفارش‌های بالای ۱٬۵۰۰٬۰۰۰ تومان ✦ خریدی راحت، با خیال آسوده</div>
+<div class="top"><span class="top-mark">✦</span> ارسال رایگان برای سفارش‌های بالای ۱٬۵۰۰٬۰۰۰ تومان <span class="top-divider">|</span> خریدی راحت، با خیال آسوده <span class="top-truck">↗</span></div>
 <header><div class="wrap">
  <div class="head"><div class="brand"><div class="logo">ش</div><div><b>شوکو لایف</b><small>انتخاب‌های خوب برای زندگی روزمره</small></div></div>
- <div class="search"><input id="search" placeholder="دنبال چه محصولی می‌گردی؟"></div>
- <div class="actions"><button class="iconbtn" onclick="openAccount()">♙ حساب کاربری</button><button class="iconbtn" onclick="openCart()">🛒 سبد <span id="count">۰</span></button></div></div>
- <nav class="nav"><a href="#home">خانه</a><a href="#categories">دسته‌بندی‌ها</a><a href="#products">محصولات</a><a href="#benefits">چرا شوکو لایف؟</a><a href="#footer">تماس با ما</a></nav>
+ <div class="search"><input id="search" placeholder="دنبال چه محصولی می‌گردی؟"><span class="search-icon">⌕</span></div>
+ <div class="actions"><button class="iconbtn account-btn" onclick="openAccount()"><span class="action-symbol">♙</span> حساب کاربری</button><button class="iconbtn cart-btn" onclick="openCart()"><span class="action-symbol">🛒</span> سبد خرید <span class="cart-count" id="count">۰</span></button></div></div>
+ <nav class="nav"><a href="#home"><span>⌂</span> خانه</a><a href="#categories"><span>▦</span> دسته‌بندی‌ها</a><a href="#products"><span>◇</span> محصولات</a><a href="#benefits"><span>♡</span> چرا شوکو لایف؟</a><a href="#footer"><span>☎</span> تماس با ما</a></nav>
 </div></header>
 <main class="wrap" id="home">
  <section class="hero"><a href="#products" aria-label="مشاهده محصولات شوکو لایف"><img src="shoko-life-banner.png" alt="بنر اصلی شوکو لایف؛ خرید آنلاین مواد غذایی، محصولات صبحانه، شکلات و تنقلات"></a></section>
