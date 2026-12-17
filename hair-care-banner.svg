@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff9e9"/><stop offset=".58" stop-color="#f5f0df"/><stop offset="1" stop-color="#e9efcf"/></linearGradient>
+ <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9c5b13"/><stop offset=".35" stop-color="#e5a52e"/><stop offset=".7" stop-color="#b46a16"/><stop offset="1" stop-color="#75400e"/></linearGradient>
+ <linearGradient id="towel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffdf3"/><stop offset="1" stop-color="#d8cbb0"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1600" height="700" fill="url(#bg)"/>
+<path d="M0 0h260c-55 70-65 145-10 230C125 220 50 180 0 125Z" fill="#dce8c5" opacity=".45"/>
+<path d="M1300 0c100 80 170 100 300 75v-75Z" fill="#a9c36f" opacity=".45"/>
+<path d="M0 590c260-30 420 45 630 110H0Z" fill="#d5dfb1" opacity=".55"/>
+<ellipse cx="310" cy="620" rx="360" ry="35" fill="#8a7955" opacity=".16" filter="url(#shadow)"/>
+<!-- folded spa towels -->
+<rect x="100" y="475" width="390" height="145" rx="42" fill="url(#towel)"/>
+<path d="M120 510c90-32 245-30 350 4M120 545c110-27 250-22 350 8M135 580c95-25 230-20 325 7" fill="none" stroke="#c6b99e" stroke-width="5" opacity=".55"/>
+<rect x="190" y="405" width="330" height="120" rx="38" fill="#f8f2e5"/>
+<path d="M215 438c85-25 215-24 280 2M220 475c80-24 205-22 270 3" fill="none" stroke="#d6c9ae" stroke-width="5" opacity=".55"/>
+<!-- bottle -->
+<rect x="75" y="225" width="170" height="300" rx="35" fill="url(#bottle)" stroke="#9d681e" stroke-width="5"/>
+<rect x="96" y="190" width="128" height="62" rx="12" fill="#282a24"/>
+<rect x="122" y="145" width="76" height="55" rx="8" fill="#24251f"/>
+<path d="M160 145v-28h110q20 0 20 14v8H180" fill="none" stroke="#292a25" stroke-width="15" stroke-linecap="round"/>
+<path d="M100 290q25-18 44 0v185q-20 20-44 0Z" fill="#ffe29a" opacity=".35"/>
+<circle cx="130" cy="320" r="4" fill="#fff2c4" opacity=".8"/><circle cx="180" cy="365" r="5" fill="#fff2c4" opacity=".7"/><circle cx="145" cy="420" r="4" fill="#fff2c4" opacity=".7"/>
+<!-- hairbrush -->
+<g transform="translate(315 360) rotate(-16)">
+ <rect x="0" y="0" width="230" height="115" rx="55" fill="#d8a65d" stroke="#a9793c" stroke-width="5"/>
+ <rect x="15" y="13" width="200" height="88" rx="43" fill="#edc98f"/>
+ <g stroke="#98703f" stroke-width="4" stroke-linecap="round">
+ <path d="M35 30v-27M65 26v-28M95 24v-28M125 24v-28M155 26v-28M185 31v-27M45 90v24M75 95v24M105 96v24M135 95v24M165 92v24M195 85v24"/>
+ <path d="M24 52v-28M55 50v-28M86 49v-28M117 49v-28M148 50v-28M179 53v-28"/>
+ </g>
+</g>
+<!-- leaves -->
+<g fill="#718d4f" opacity=".9"><ellipse cx="65" cy="575" rx="65" ry="25" transform="rotate(-30 65 575)"/><ellipse cx="80" cy="635" rx="70" ry="23" transform="rotate(18 80 635)"/><ellipse cx="500" cy="625" rx="85" ry="22" transform="rotate(-25 500 625)"/></g>
+<g fill="#fffdf2"><circle cx="65" cy="650" r="13"/><circle cx="88" cy="662" r="11"/><circle cx="42" cy="665" r="10"/></g>
+</svg>
